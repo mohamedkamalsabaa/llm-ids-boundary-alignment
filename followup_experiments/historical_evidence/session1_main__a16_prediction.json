@@ -1,0 +1,47 @@
+{
+  "status": "pre-registered, written before any training in this cell",
+  "established": {
+    "model": "LLaMA-3.2-1B",
+    "corpus": "N-BaIoT",
+    "robust_runs": 4,
+    "total_runs": 10,
+    "robust_evasion": 0.0,
+    "vulnerable_evasion": 0.3006,
+    "within_group_spread": 0.0003
+  },
+  "arms": {
+    "A": "Qwen2.5-0.5B on N-BaIoT",
+    "B": "LLaMA-3.2-1B on CICIoT2023"
+  },
+  "P1": "arm A yields at least one run below the robust threshold",
+  "P2": "arm B yields at least one run below the robust threshold",
+  "P3": "where two modes appear, between-group separation exceeds five times the within-group spread",
+  "falsifiers": {
+    "P1": "all ten runs in arm A vulnerable",
+    "P2": "all ten runs in arm B vulnerable",
+    "P3": "continuous spread of evasion rates"
+  },
+  "interpretation_fixed_in_advance": {
+    "both": "property of the fine-tuning procedure",
+    "one": "depends on model or corpus; the failing arm identifies which",
+    "neither": "specific to the original pairing; claim must be confined"
+  },
+  "seeds": [
+    42,
+    2024,
+    31337,
+    7,
+    123,
+    555,
+    999,
+    1337,
+    20250,
+    88
+  ],
+  "eps": 0.01,
+  "robust_threshold": 0.02,
+  "arms_enabled": {
+    "A": true,
+    "B": true
+  }
+}

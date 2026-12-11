@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript if you use this artifact."
+title: "One Recipe, Two Outcomes: Auditing Representation Collisions and Adversarial Evasion in LLM Intrusion Detectors"
+type: software
+authors:
+  - family-names: Sabaa
+    given-names: Mohamed
+  - family-names: Lasla
+    given-names: Noureddine
+  - family-names: Khanfor
+    given-names: Abdullah
+repository-code: "https://github.com/mohamedkamalsabaa/llm-ids-boundary-alignment"
+license: MIT

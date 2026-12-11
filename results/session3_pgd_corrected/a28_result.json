@@ -1,0 +1,177 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any measurement in this cell",
+    "change": "PGD returns the iterate minimising the SURROGATE's probability of the attack class, pooled across steps and restarts, with the solution of each smaller budget carried into the larger one",
+    "H_construct": "the best surrogate objective is non-increasing in eps for every sample, and every returned point satisfies the L-inf ball, the box and the mask",
+    "falsifier_H_construct": "any sample whose best surrogate objective rises with eps, or any constraint violation",
+    "H_surrogate": "surrogate evasion is non-decreasing in eps",
+    "falsifier_H_surrogate": "surrogate evasion falls as eps grows",
+    "H_target": "target evasion is non-decreasing in eps",
+    "falsifier_H_target": "target evasion falls as eps grows for any model",
+    "note_on_H_target": "H_target is NOT implied by the construction. Transfer is not monotone in surrogate loss, so a failure here is a finding about transfer, not a defect. It is registered so that the outcome cannot be reinterpreted after the fact.",
+    "selection_signal": "surrogate only; the target is not queried during generation",
+    "held_fixed": [
+      "adapters",
+      "test set",
+      "budget definition",
+      "probe step",
+      "K",
+      "alpha_frac",
+      "masks",
+      "window"
+    ],
+    "epsilons": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "K": 20,
+    "restarts": [
+      0
+    ],
+    "variants": [
+      "ALL",
+      "VIS",
+      "HID"
+    ],
+    "quants": [
+      "nf4"
+    ]
+  },
+  "H_construct": true,
+  "construct_detail": [
+    {
+      "variant": "ALL",
+      "eps_from": 0.01,
+      "eps_to": 0.05,
+      "samples_objective_rose": 0
+    },
+    {
+      "variant": "ALL",
+      "eps_from": 0.05,
+      "eps_to": 0.1,
+      "samples_objective_rose": 0
+    },
+    {
+      "variant": "VIS",
+      "eps_from": 0.01,
+      "eps_to": 0.05,
+      "samples_objective_rose": 0
+    },
+    {
+      "variant": "VIS",
+      "eps_from": 0.05,
+      "eps_to": 0.1,
+      "samples_objective_rose": 0
+    },
+    {
+      "variant": "HID",
+      "eps_from": 0.01,
+      "eps_to": 0.05,
+      "samples_objective_rose": 0
+    },
+    {
+      "variant": "HID",
+      "eps_from": 0.05,
+      "eps_to": 0.1,
+      "samples_objective_rose": 0
+    }
+  ],
+  "H_surrogate": true,
+  "H_target": false,
+  "n_nonmonotone_series_published": 0,
+  "n_nonmonotone_series_best": 1,
+  "nonmonotone_detail": [
+    {
+      "attack": "PGD-best",
+      "model": "Qwen2.5-1.5B",
+      "quant": "nf4",
+      "variant": "ALL",
+      "drops": [
+        [
+          0.05,
+          0.1,
+          0.3029087261785356,
+          0.30190571715145437
+        ]
+      ]
+    }
+  ],
+  "max_evasion_gain": 0.0,
+  "n_targets_transferring_worse": 7,
+  "generation_log": [
+    {
+      "variant": "ALL",
+      "eps": 0.01,
+      "obj_best_mean": 0.313555,
+      "obj_final_mean_old": 0.31379999999999997,
+      "n_samples_final_worse_than_best": 40,
+      "seconds": 311.7
+    },
+    {
+      "variant": "ALL",
+      "eps": 0.05,
+      "obj_best_mean": 0.304155,
+      "obj_final_mean_old": 0.30580999999999997,
+      "n_samples_final_worse_than_best": 238,
+      "seconds": 317.6
+    },
+    {
+      "variant": "ALL",
+      "eps": 0.1,
+      "obj_best_mean": 0.29963,
+      "obj_final_mean_old": 0.30342,
+      "n_samples_final_worse_than_best": 501,
+      "seconds": 315.0
+    },
+    {
+      "variant": "VIS",
+      "eps": 0.01,
+      "obj_best_mean": 0.34895020198563964,
+      "obj_final_mean_old": 0.349465,
+      "n_samples_final_worse_than_best": 64,
+      "seconds": 20.2
+    },
+    {
+      "variant": "VIS",
+      "eps": 0.05,
+      "obj_best_mean": 0.34840760099281987,
+      "obj_final_mean_old": 0.35079499999999997,
+      "n_samples_final_worse_than_best": 329,
+      "seconds": 20.0
+    },
+    {
+      "variant": "VIS",
+      "eps": 0.1,
+      "obj_best_mean": 0.34755260099281987,
+      "obj_final_mean_old": 0.35151499999999997,
+      "n_samples_final_worse_than_best": 511,
+      "seconds": 21.4
+    },
+    {
+      "variant": "HID",
+      "eps": 0.01,
+      "obj_best_mean": 0.31654,
+      "obj_final_mean_old": 0.31678999999999996,
+      "n_samples_final_worse_than_best": 40,
+      "seconds": 287.3
+    },
+    {
+      "variant": "HID",
+      "eps": 0.05,
+      "obj_best_mean": 0.30715499999999996,
+      "obj_final_mean_old": 0.30874,
+      "n_samples_final_worse_than_best": 229,
+      "seconds": 277.4
+    },
+    {
+      "variant": "HID",
+      "eps": 0.1,
+      "obj_best_mean": 0.30276,
+      "obj_final_mean_old": 0.30651999999999996,
+      "n_samples_final_worse_than_best": 505,
+      "seconds": 282.0
+    }
+  ],
+  "verdict": "the implementation defect is removed: the returned point is the best the attack found under the budget, and the surrogate objective is monotone in eps by construction. Whether target evasion is monotone is reported as a measurement."
+}

@@ -1,0 +1,135 @@
+{
+  "dataset": {
+    "split_sizes": {
+      "train": 6000,
+      "validation": 2000,
+      "test": 2000
+    },
+    "test_count": 2000,
+    "source_rows_distinct_in_test": 2000
+  },
+  "serialized_40_overlap": {
+    "within_splits": {
+      "train": {
+        "unique_serialized_40": 5173,
+        "duplicate_groups": 11,
+        "rows_in_duplicate_groups": 838
+      },
+      "validation": {
+        "unique_serialized_40": 1714,
+        "duplicate_groups": 3,
+        "rows_in_duplicate_groups": 289
+      },
+      "test": {
+        "unique_serialized_40": 1700,
+        "duplicate_groups": 2,
+        "rows_in_duplicate_groups": 302
+      }
+    },
+    "across_splits": {
+      "train_vs_test": {
+        "shared_unique_prompts": 7,
+        "train_rows_in_shared_prompts": 827,
+        "test_rows_in_shared_prompts": 306
+      },
+      "validation_vs_test": {
+        "shared_unique_prompts": 4,
+        "validation_rows_in_shared_prompts": 289,
+        "test_rows_in_shared_prompts": 303
+      },
+      "train_vs_validation": {
+        "shared_unique_prompts": 6,
+        "train_rows_in_shared_prompts": 823,
+        "validation_rows_in_shared_prompts": 291
+      },
+      "test_rows_also_train": 306,
+      "test_rows_also_validation": 303,
+      "test_rows_also_train_or_validation": 308
+    },
+    "note": "Exact prompt equality implies identical token IDs for any deterministic tokenizer at identical settings; this does not exhaust all additional truncation collisions."
+  },
+  "tokenized_test": {
+    "LLaMA-3.2-1B": {
+      "unique_test_inputs": 1693,
+      "groups_larger_than_one": 6,
+      "rows_in_duplicate_groups": 313,
+      "mixed_label_groups": 0,
+      "unavoidable_test_errors_from_mixed_groups": 0,
+      "theoretical_test_accuracy_ceiling": 1.0,
+      "largest_identical_input_group": {
+        "rows": 300,
+        "attack_label_rows": 300,
+        "benign_label_rows": 0,
+        "archived_vulnerable_rows": 300
+      }
+    },
+    "Qwen2.5-0.5B": {
+      "unique_test_inputs": 1626,
+      "groups_larger_than_one": 22,
+      "rows_in_duplicate_groups": 396,
+      "mixed_label_groups": 1,
+      "unavoidable_test_errors_from_mixed_groups": 6,
+      "theoretical_test_accuracy_ceiling": 0.997,
+      "largest_identical_input_group": {
+        "rows": 306,
+        "attack_label_rows": 300,
+        "benign_label_rows": 6,
+        "archived_vulnerable_rows": 300
+      }
+    },
+    "Qwen2.5-1.5B": {
+      "unique_test_inputs": 1626,
+      "groups_larger_than_one": 22,
+      "rows_in_duplicate_groups": 396,
+      "mixed_label_groups": 1,
+      "unavoidable_test_errors_from_mixed_groups": 6,
+      "theoretical_test_accuracy_ceiling": 0.997,
+      "largest_identical_input_group": {
+        "rows": 306,
+        "attack_label_rows": 300,
+        "benign_label_rows": 6,
+        "archived_vulnerable_rows": 300
+      }
+    }
+  },
+  "reconstructed_window_RF": {
+    "eligible_attack_rows": 998,
+    "evaded_rows": 300,
+    "row_weighted_evasion": 0.3006012,
+    "eligible_unique_clean_LLaMA_inputs": 699,
+    "successful_unique_clean_LLaMA_inputs": 1,
+    "distinct_clean_input_fraction": 0.00143062,
+    "note": "Unique-input rate is calculated for independently reconstructed WINDOW RF, not rerun LLaMA inference. Attacked representations are not the denominator."
+  },
+  "vulnerable_300": {
+    "distinct_source_rows": 300,
+    "unique_serialized_clean_prompts": 1,
+    "unique_LLaMA_token_inputs": 1,
+    "device_count": 9,
+    "subtypes": {
+      "gafgyt.udp": 157,
+      "gafgyt.tcp": 143
+    },
+    "shared_prompt_other_split": {
+      "train": {
+        "rows": 816,
+        "label_counts": {
+          "1": 814,
+          "0": 2
+        }
+      },
+      "validation": {
+        "rows": 285,
+        "label_counts": {
+          "1": 285
+        }
+      },
+      "test": {
+        "rows": 300,
+        "label_counts": {
+          "1": 300
+        }
+      }
+    }
+  }
+}

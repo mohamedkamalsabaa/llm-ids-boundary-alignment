@@ -1,0 +1,36 @@
+% Original Table V, preserved verbatim as supporting material.
+\begin{table*}[t]
+  \centering
+  \caption{All eleven pre-specified analyses and their recorded verdicts.}
+  \label{tab:prereg}
+  \setlength{\tabcolsep}{3pt}\footnotesize
+  \begin{tabular}{p{4.6cm}p{3.0cm}p{5.6cm}l}
+    \toprule
+    \textbf{Registered prediction} & \textbf{Falsifier} & \textbf{Result} & \textbf{Outcome}\\
+    \midrule
+    Equivalence interpolates with task difficulty & quantity outside bracket
+      & falsified in one run, satisfied in another & unstable\\
+    Decision margin separates the outcomes & any overlap of ranges
+      & ranges overlap, one-sided $p\!=\!0.176$ & falsified\\
+    A second model family shows two outcomes & all ten runs evade
+      & 0/10 zero-evasion, single mode & falsified\\
+    A second corpus shows two outcomes & all ten runs evade
+      & 10/10 zero-evasion; surrogate evasion $0.0032$ & uninformative (guard)\\
+    A weight-space statistic separates the outcomes & every statistic overlaps
+      & 0 of 34 separate, family-wise $p\!=\!1.000$ & falsified\\
+    Outcome is fixed by the seed within a session & any arm gives two outcomes
+      & 10 runs, one outcome, identical failure sets & supported\\
+    Matched serialization width removes the effect & control family changes
+      & control moved from 0/10 to 10/10 & uninformative (control)\\
+    The zero-evasion outcome repeats at a fixed seed & more than one outcome
+      & 5 runs, one outcome, identical sets & supported\\
+    A $\ge0.1$ gap survives attack regeneration & any seed/family gap $<0.1$
+      & 15 configurations; 3 ties, no reversals
+      & falsified (registered criterion)\\
+    Ordering survives inside the observation window & any surrogate reverses it
+      & 8/8 identical, spread $0.0000$ & supported\\
+    Random perturbation reaches $<$1/10 of guided & ratio $\ge 0.10$
+      & maximum support-matched $0.520$ (six-control mean $0.491$) & falsified\\
+    \bottomrule
+  \end{tabular}
+\end{table*}

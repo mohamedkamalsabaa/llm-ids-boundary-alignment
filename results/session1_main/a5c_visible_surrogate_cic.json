@@ -1,0 +1,88 @@
+{
+  "n_visible_min": 10,
+  "n_visible_max": 15,
+  "n_features": 46,
+  "scale_mode": "prop",
+  "rel_delta_full_space": 1e-05,
+  "rel_delta_visible_space": 0.001,
+  "probe_sweep_visible": [
+    {
+      "rel_delta": 1e-05,
+      "density_masked": 0.006,
+      "density_all": 0.006
+    },
+    {
+      "rel_delta": 0.0001,
+      "density_masked": 0.0155,
+      "density_all": 0.0155
+    },
+    {
+      "rel_delta": 0.001,
+      "density_masked": 0.079,
+      "density_all": 0.079
+    },
+    {
+      "rel_delta": 0.01,
+      "density_masked": 0.295,
+      "density_all": 0.295
+    },
+    {
+      "rel_delta": 0.1,
+      "density_masked": 0.479,
+      "density_all": 0.479
+    }
+  ],
+  "signal_by_subset": [
+    {
+      "subset": "full (46)",
+      "n_features": 46,
+      "acc": 0.953,
+      "f1": 0.9528112449799196
+    },
+    {
+      "subset": "visible (10)",
+      "n_features": 10,
+      "acc": 0.902,
+      "f1": 0.9006085192697769
+    },
+    {
+      "subset": "hidden (31)",
+      "n_features": 31,
+      "acc": 0.9425,
+      "f1": 0.9417131272174354
+    }
+  ],
+  "eps_effective_visible": 0.05,
+  "per_model_visibility": {
+    "Qwen2.5-0.5B": {
+      "n_probe": 64,
+      "visible_min": 10,
+      "visible_median": 11.0,
+      "visible_max": 12,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 46,
+      "n_features_prompt": 40
+    },
+    "Qwen2.5-1.5B": {
+      "n_probe": 64,
+      "visible_min": 10,
+      "visible_median": 11.0,
+      "visible_max": 12,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 46,
+      "n_features_prompt": 40
+    },
+    "LLaMA-3.2-1B": {
+      "n_probe": 64,
+      "visible_min": 14,
+      "visible_median": 15.0,
+      "visible_max": 15,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 46,
+      "n_features_prompt": 40
+    }
+  }
+}

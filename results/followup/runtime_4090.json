@@ -1,0 +1,97 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "versions": {
+      "torch": "2.8.0+cu128",
+      "transformers": "5.17.0",
+      "peft": "0.21.0",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.16.0",
+      "tokenizers": "0.23.3",
+      "numpy": "2.1.2",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "safetensors": "0.8.0"
+    },
+    "cuda": "12.8",
+    "driver": "595.112.07",
+    "cudnn": 91002,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "gpu_bytes": 25252724736,
+    "gpu_uuid": "007525d5-a6b6-2cc4-b0ef-e908a11b066e",
+    "capability": [
+      8,
+      9
+    ],
+    "deterministic_algorithms": false,
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false,
+    "matmul_tf32": false,
+    "cudnn_tf32": true
+  },
+  "base_sha256": {
+    "config.json": "2febf68cea25bf4611be02b7536f2488a5ba523bb1134986e3610152abe74fdb",
+    "tokenizer.json": "bbc1904d35169c542dffbe1f7589a5994ec7426d9e5b609d07bab876f32e97ab",
+    "tokenizer_config.json": "24e8a6dc2547164b7002e3125f10b415105644fcf02bf9ad8b674c87b1eaaed6",
+    "model.safetensors": "1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f",
+    "special_tokens_map.json": "b7455f0e8f00539108837bfa586c4fbf424e31f8717819a6798be74bef813d05"
+  },
+  "plan_sha256": "3bae630b2c62d4cddcdb22a2bf02de20585ff417c5c3cc7a6d67838175e1ea07",
+  "recipe": {
+    "epochs": 3,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "max_grad_norm": 0.3,
+    "warmup_steps": 17,
+    "logging_steps": 30,
+    "dataloader_num_workers": 2,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "compute_dtype": "float16",
+    "double_quant": true,
+    "quant_type": "nf4",
+    "targets": [
+      "q_proj",
+      "v_proj",
+      "k_proj",
+      "o_proj"
+    ],
+    "max_len": 128,
+    "prediction_batch_size": 32
+  },
+  "arm_recipes": {
+    "group": {
+      "max_length": 128,
+      "base_precision": "nf4"
+    },
+    "alternative": {
+      "max_length": 128,
+      "base_precision": "nf4"
+    },
+    "matched": {
+      "max_length": 128,
+      "base_precision": "nf4"
+    },
+    "device": {
+      "max_length": 128,
+      "base_precision": "nf4"
+    },
+    "original": {
+      "max_length": 128,
+      "base_precision": "nf4"
+    },
+    "context512": {
+      "max_length": 512,
+      "base_precision": "nf4"
+    },
+    "fp16": {
+      "max_length": 128,
+      "base_precision": "fp16"
+    }
+  },
+  "extension_sha256": "20566e3bd6a0b8c953dc7d3897199b93e324a773b28536a94007ac6e99b5148f",
+  "package_sha256": "832811c8150765139b691d260c47707e135bfbb61ea29ab138576edf16040d03"
+}

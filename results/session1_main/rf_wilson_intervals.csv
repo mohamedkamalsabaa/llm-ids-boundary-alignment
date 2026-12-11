@@ -1,0 +1,3 @@
+dataset,model,n,acc,ci_lo,ci_hi,mcnemar_p,significance,cohen_h
+N-BaIoT,RF,2000,0.999,0.996,1.0,1.0,n.s.,0.0
+CICIoT2023,RF,2000,0.953,0.943,0.961,,—,0.2842

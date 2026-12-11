@@ -1,0 +1,40 @@
+{
+  "guided_attack_count": 8,
+  "guided_unique_indices": 300,
+  "pairwise_jaccard_min": 1.0,
+  "guided_pairs": 28,
+  "random_counts": {
+    "random_dense_0__vulnerable": 146,
+    "random_support_0__vulnerable": 142,
+    "random_dense_1__vulnerable": 144,
+    "random_support_1__vulnerable": 146,
+    "random_dense_2__vulnerable": 149,
+    "random_support_2__vulnerable": 156
+  },
+  "random_union_count": 295,
+  "random_union_subset_guided": true,
+  "random_unrecovered_indices": [
+    530,
+    791,
+    1280,
+    1368,
+    1736
+  ],
+  "robust_counts": {
+    "rf_seed11__robust": 0,
+    "rf_seed22__robust": 0,
+    "rf_seed33__robust": 0,
+    "rf_seed44__robust": 0,
+    "rf_seed55__robust": 0,
+    "ExtraTrees__robust": 0,
+    "HistGB__robust": 0,
+    "MLP__robust": 0,
+    "random_dense_0__robust": 0,
+    "random_support_0__robust": 0,
+    "random_dense_1__robust": 1,
+    "random_support_1__robust": 0,
+    "random_dense_2__robust": 0,
+    "random_support_2__robust": 0
+  },
+  "note": "Verified archived arrays; no original neural model inference rerun."
+}

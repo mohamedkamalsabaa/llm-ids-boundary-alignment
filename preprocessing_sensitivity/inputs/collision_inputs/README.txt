@@ -1,0 +1,1 @@
+Extracted unchanged from llm-ids-boundary-alignment-final-traceable.zip, except cluster_test_indices.npy derived from test_rows_audited.csv. Original sampled N-BaIoT float32 arrays; archived reconstructed test token IDs and masks. No model weights.

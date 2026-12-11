@@ -1,0 +1,158 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any measurement in this cell",
+    "P1": "inside the window, support-matched random perturbation yields evasion below one tenth of the guided rate on the vulnerable adapter",
+    "P2": "the flipped sets of the eight window-matched guided attacks are identical",
+    "falsifiers": {
+      "P1": "ratio reaches 10% or more",
+      "P2": "any pair of flipped sets differs"
+    },
+    "note_on_P1": "A21 registered this threshold in words as one tenth while coding one half; the measured 0.387 fell between them. The stricter value is used here and the looser is reported as a landmark, not a criterion.",
+    "full_space_reference": {
+      "support_matched_random": [
+        0.1072,
+        0.1082,
+        0.1162
+      ],
+      "guided": 0.3006
+    },
+    "window": 10,
+    "eps": 0.01
+  },
+  "verdict": "set-stable but not specifically adversarial: a fixed set of samples moves under almost any perturbation of this size",
+  "P1": false,
+  "P2": true,
+  "ratio": 0.5199999999999999,
+  "guided_median": 0.30060120240480964,
+  "random_support_max": 0.156312625250501,
+  "random_dense_max": 0.1492985971943888,
+  "pairwise_jaccard_min": 1.0,
+  "rows": [
+    {
+      "attack": "rf_seed11",
+      "kind": "guided",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300
+    },
+    {
+      "attack": "rf_seed22",
+      "kind": "guided",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300
+    },
+    {
+      "attack": "rf_seed33",
+      "kind": "guided",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300
+    },
+    {
+      "attack": "rf_seed44",
+      "kind": "guided",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300
+    },
+    {
+      "attack": "rf_seed55",
+      "kind": "guided",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300
+    },
+    {
+      "attack": "ExtraTrees",
+      "kind": "guided",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300
+    },
+    {
+      "attack": "HistGB",
+      "kind": "guided",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300
+    },
+    {
+      "attack": "MLP",
+      "kind": "guided",
+      "surrogate_evasion": 0.31763527054108215,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300
+    },
+    {
+      "attack": "random_dense_0",
+      "kind": "random_dense",
+      "surrogate_evasion": NaN,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.1462925851703407,
+      "flips_vulnerable": 146
+    },
+    {
+      "attack": "random_support_0",
+      "kind": "random_support",
+      "surrogate_evasion": NaN,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.14228456913827656,
+      "flips_vulnerable": 142
+    },
+    {
+      "attack": "random_dense_1",
+      "kind": "random_dense",
+      "surrogate_evasion": NaN,
+      "evasion_robust": 0.0,
+      "flips_robust": 1,
+      "evasion_vulnerable": 0.14428857715430862,
+      "flips_vulnerable": 144
+    },
+    {
+      "attack": "random_support_1",
+      "kind": "random_support",
+      "surrogate_evasion": NaN,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.1462925851703407,
+      "flips_vulnerable": 146
+    },
+    {
+      "attack": "random_dense_2",
+      "kind": "random_dense",
+      "surrogate_evasion": NaN,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.1492985971943888,
+      "flips_vulnerable": 149
+    },
+    {
+      "attack": "random_support_2",
+      "kind": "random_support",
+      "surrogate_evasion": NaN,
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.156312625250501,
+      "flips_vulnerable": 156
+    }
+  ]
+}

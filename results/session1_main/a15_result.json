@@ -1,0 +1,164 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any training in this cell",
+    "hypothesis": "mean decision margin on clean test inputs separates robust from vulnerable adapters, robust larger",
+    "primary_statistic": "complete separation: min(robust margins) > max(vulnerable margins)",
+    "secondary": [
+      "Mann-Whitney U on group means",
+      "rank-biserial effect size"
+    ],
+    "falsifier": "any overlap between the groups' margin ranges, regardless of the size of the mean difference",
+    "margin_definitions_recorded": [
+      "mean over all test samples (PRIMARY)",
+      "median over all test samples (secondary)",
+      "mean over samples the surrogate flips (secondary)"
+    ],
+    "model": "LLaMA-3.2-1B",
+    "seeds": [
+      42,
+      2024,
+      31337,
+      7,
+      123,
+      555,
+      999,
+      1337,
+      20250,
+      88
+    ],
+    "eps": 0.01,
+    "robust_threshold": 0.02,
+    "motivating_observation": {
+      "robust_seed_555_mean_margin": 17.406,
+      "vulnerable_seed_7_mean_margin": 15.706,
+      "source": "A14, one adapter per group"
+    }
+  },
+  "verdict": "H1 falsified: the margin ranges overlap",
+  "robust_margins": [
+    17.081584930419922,
+    15.069785118103027,
+    20.4049015045166,
+    18.40538215637207,
+    17.298921585083008,
+    18.494367599487305
+  ],
+  "vulnerable_margins": [
+    16.788780212402344,
+    17.813812255859375,
+    17.255901336669922,
+    15.903538703918457
+  ],
+  "rows": [
+    {
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "margin_mean": 16.788780212402344,
+      "margin_median": 16.890625,
+      "margin_on_rf_flips": 10.212923049926758,
+      "margin_std": 4.328713417053223,
+      "minutes": 7.13522021373113
+    },
+    {
+      "seed": 2024,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "robust": true,
+      "margin_mean": 17.081584930419922,
+      "margin_median": 17.32421875,
+      "margin_on_rf_flips": 10.757909774780273,
+      "margin_std": 3.8404040336608887,
+      "minutes": 7.268753496805827
+    },
+    {
+      "seed": 31337,
+      "clean_acc": 0.999,
+      "evasion": 0.0,
+      "robust": true,
+      "margin_mean": 15.069785118103027,
+      "margin_median": 13.0234375,
+      "margin_on_rf_flips": 11.32421875,
+      "margin_std": 3.6689913272857666,
+      "minutes": 7.212560947736105
+    },
+    {
+      "seed": 7,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "margin_mean": 17.813812255859375,
+      "margin_median": 16.59375,
+      "margin_on_rf_flips": 9.935579299926758,
+      "margin_std": 5.322302341461182,
+      "minutes": 7.107581051190694
+    },
+    {
+      "seed": 123,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "robust": true,
+      "margin_mean": 20.4049015045166,
+      "margin_median": 19.359375,
+      "margin_on_rf_flips": 11.914094924926758,
+      "margin_std": 5.688523292541504,
+      "minutes": 7.065827306111654
+    },
+    {
+      "seed": 555,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "margin_mean": 17.255901336669922,
+      "margin_median": 17.337890625,
+      "margin_on_rf_flips": 12.19140625,
+      "margin_std": 3.3047850131988525,
+      "minutes": 7.094421529769898
+    },
+    {
+      "seed": 999,
+      "clean_acc": 0.999,
+      "evasion": 0.0,
+      "robust": true,
+      "margin_mean": 18.40538215637207,
+      "margin_median": 14.310546875,
+      "margin_on_rf_flips": 12.34375,
+      "margin_std": 7.5049543380737305,
+      "minutes": 7.007113567988077
+    },
+    {
+      "seed": 1337,
+      "clean_acc": 0.999,
+      "evasion": 0.0,
+      "robust": true,
+      "margin_mean": 17.298921585083008,
+      "margin_median": 16.029296875,
+      "margin_on_rf_flips": 11.062435150146484,
+      "margin_std": 4.444831371307373,
+      "minutes": 7.149619913101196
+    },
+    {
+      "seed": 20250,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "margin_mean": 15.903538703918457,
+      "margin_median": 16.474609375,
+      "margin_on_rf_flips": 10.336002349853516,
+      "margin_std": 3.1696317195892334,
+      "minutes": 7.442919540405273
+    },
+    {
+      "seed": 88,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "robust": true,
+      "margin_mean": 18.494367599487305,
+      "margin_median": 17.796875,
+      "margin_on_rf_flips": 17.796939849853516,
+      "margin_std": 5.4171953201293945,
+      "minutes": 7.202041749159495
+    }
+  ]
+}

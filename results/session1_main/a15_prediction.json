@@ -1,0 +1,35 @@
+{
+  "status": "pre-registered, written before any training in this cell",
+  "hypothesis": "mean decision margin on clean test inputs separates robust from vulnerable adapters, robust larger",
+  "primary_statistic": "complete separation: min(robust margins) > max(vulnerable margins)",
+  "secondary": [
+    "Mann-Whitney U on group means",
+    "rank-biserial effect size"
+  ],
+  "falsifier": "any overlap between the groups' margin ranges, regardless of the size of the mean difference",
+  "margin_definitions_recorded": [
+    "mean over all test samples (PRIMARY)",
+    "median over all test samples (secondary)",
+    "mean over samples the surrogate flips (secondary)"
+  ],
+  "model": "LLaMA-3.2-1B",
+  "seeds": [
+    42,
+    2024,
+    31337,
+    7,
+    123,
+    555,
+    999,
+    1337,
+    20250,
+    88
+  ],
+  "eps": 0.01,
+  "robust_threshold": 0.02,
+  "motivating_observation": {
+    "robust_seed_555_mean_margin": 17.406,
+    "vulnerable_seed_7_mean_margin": 15.706,
+    "source": "A14, one adapter per group"
+  }
+}

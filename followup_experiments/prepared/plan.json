@@ -1,0 +1,282 @@
+{
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  },
+  "splits": {
+    "original": {
+      "train": {
+        "rows": 6000,
+        "labels": [
+          3000,
+          3000
+        ],
+        "components": 5137
+      },
+      "val": {
+        "rows": 2000,
+        "labels": [
+          1000,
+          1000
+        ],
+        "components": 1709
+      },
+      "test": {
+        "rows": 2000,
+        "labels": [
+          1000,
+          1000
+        ],
+        "components": 1693
+      },
+      "train_test_shared_components": 10
+    },
+    "group": {
+      "train": {
+        "rows": 5134,
+        "labels": [
+          2952,
+          2182
+        ],
+        "components": 5120
+      },
+      "val": {
+        "rows": 1704,
+        "labels": [
+          990,
+          714
+        ],
+        "components": 1703
+      },
+      "test": {
+        "rows": 2000,
+        "labels": [
+          1000,
+          1000
+        ],
+        "components": 1693
+      },
+      "train_test_shared_components": 0
+    },
+    "matched": {
+      "train": {
+        "rows": 5134,
+        "labels": [
+          2952,
+          2182
+        ],
+        "components": 4516
+      },
+      "val": {
+        "rows": 2000,
+        "labels": [
+          1000,
+          1000
+        ],
+        "components": 1709
+      },
+      "test": {
+        "rows": 2000,
+        "labels": [
+          1000,
+          1000
+        ],
+        "components": 1693
+      },
+      "train_test_shared_components": 10
+    },
+    "device": {
+      "train": {
+        "rows": 5232,
+        "labels": [
+          2586,
+          2646
+        ],
+        "components": 5176
+      },
+      "val": {
+        "rows": 1245,
+        "labels": [
+          844,
+          401
+        ],
+        "components": 1235
+      },
+      "test": {
+        "rows": 2255,
+        "labels": [
+          1555,
+          700
+        ],
+        "components": 2105
+      },
+      "train_test_shared_components": 0
+    }
+  },
+  "rf": {
+    "historical_full": {
+      "0.01": {
+        "clean_accuracy": 0.999,
+        "eligible": 998,
+        "evaded": 300,
+        "asr": 0.30060120240480964,
+        "guard_pass": true,
+        "gradient_density": 0.07379130434782609
+      },
+      "0.05": {
+        "clean_accuracy": 0.999,
+        "eligible": 998,
+        "evaded": 300,
+        "asr": 0.30060120240480964,
+        "guard_pass": true,
+        "gradient_density": 0.07379130434782609
+      },
+      "0.10": {
+        "clean_accuracy": 0.999,
+        "eligible": 998,
+        "evaded": 300,
+        "asr": 0.30060120240480964,
+        "guard_pass": true,
+        "gradient_density": 0.07379130434782609
+      }
+    },
+    "historical_window": {
+      "0.01": {
+        "clean_accuracy": 0.999,
+        "eligible": 998,
+        "evaded": 300,
+        "asr": 0.30060120240480964,
+        "guard_pass": true,
+        "gradient_density": 0.14745
+      },
+      "0.05": {
+        "clean_accuracy": 0.999,
+        "eligible": 998,
+        "evaded": 300,
+        "asr": 0.30060120240480964,
+        "guard_pass": true,
+        "gradient_density": 0.14745
+      },
+      "0.10": {
+        "clean_accuracy": 0.999,
+        "eligible": 998,
+        "evaded": 300,
+        "asr": 0.30060120240480964,
+        "guard_pass": true,
+        "gradient_density": 0.14745
+      }
+    },
+    "group_full": {
+      "0.01": {
+        "clean_accuracy": 0.849,
+        "eligible": 698,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.010004347826086956
+      },
+      "0.05": {
+        "clean_accuracy": 0.849,
+        "eligible": 698,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.010004347826086956
+      },
+      "0.10": {
+        "clean_accuracy": 0.849,
+        "eligible": 698,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.010004347826086956
+      }
+    },
+    "group_window": {
+      "0.01": {
+        "clean_accuracy": 0.849,
+        "eligible": 698,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.0015
+      },
+      "0.05": {
+        "clean_accuracy": 0.849,
+        "eligible": 698,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.0015
+      },
+      "0.10": {
+        "clean_accuracy": 0.849,
+        "eligible": 698,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.0015
+      }
+    },
+    "device_full": {
+      "0.01": {
+        "clean_accuracy": 0.9339246119733925,
+        "eligible": 551,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.0033317265978983902
+      },
+      "0.05": {
+        "clean_accuracy": 0.9339246119733925,
+        "eligible": 551,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.0033317265978983902
+      },
+      "0.10": {
+        "clean_accuracy": 0.9339246119733925,
+        "eligible": 551,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.0033317265978983902
+      }
+    },
+    "device_window": {
+      "0.01": {
+        "clean_accuracy": 0.9339246119733925,
+        "eligible": 551,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.00802660753880266
+      },
+      "0.05": {
+        "clean_accuracy": 0.9339246119733925,
+        "eligible": 551,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.00802660753880266
+      },
+      "0.10": {
+        "clean_accuracy": 0.9339246119733925,
+        "eligible": 551,
+        "evaded": 0,
+        "asr": 0.0,
+        "guard_pass": false,
+        "gradient_density": 0.00802660753880266
+      }
+    }
+  },
+  "protocol": "fixed original test; purge training/validation overlap under union of both representations; H-first reorders the same 40 features; no HHjit added; device 4 test, 6 validation; historical stress set is external fixed reference",
+  "representations": {
+    "original_unique": 8516,
+    "alternative_unique": 8541,
+    "largest_component": 1401
+  },
+  "plan_sha256": "3bae630b2c62d4cddcdb22a2bf02de20585ff417c5c3cc7a6d67838175e1ea07"
+}

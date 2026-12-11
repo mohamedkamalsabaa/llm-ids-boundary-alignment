@@ -1,0 +1,10 @@
+device_name,test_count,vulnerable_count,vulnerable_fraction
+Danmini_Doorbell,243,25,0.102880658436214
+Ecobee_Thermostat,157,39,0.2484076433121019
+Ennio_Doorbell,111,29,0.26126126126126126
+Philips_B120N10_Baby_Monitor,432,32,0.07407407407407407
+Provision_PT_737E_Security_Camera,228,40,0.17543859649122806
+Provision_PT_838_Security_Camera,290,34,0.11724137931034483
+Samsung_SNH_1011_N_Webcam,148,27,0.18243243243243243
+SimpleHome_XCS7_1002_WHT_Security_Camera,225,40,0.17777777777777778
+SimpleHome_XCS7_1003_WHT_Security_Camera,166,34,0.20481927710843373

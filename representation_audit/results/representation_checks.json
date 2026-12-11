@@ -1,0 +1,117 @@
+{
+  "serialized_40": {
+    "unique_test": 1700,
+    "unique_vulnerable": 1,
+    "largest_group_test": 300,
+    "largest_group_vulnerable": 300,
+    "vulnerable_rows_sharing_input_with_other_test_rows": 0
+  },
+  "raw_float32": {
+    "7": {
+      "unique_test": 1650,
+      "unique_vulnerable": 1,
+      "largest_group_test": 303,
+      "largest_group_vulnerable": 300,
+      "vulnerable_rows_sharing_input_with_other_test_rows": 300
+    },
+    "10": {
+      "unique_test": 1700,
+      "unique_vulnerable": 1,
+      "largest_group_test": 300,
+      "largest_group_vulnerable": 300,
+      "vulnerable_rows_sharing_input_with_other_test_rows": 0
+    },
+    "11": {
+      "unique_test": 1700,
+      "unique_vulnerable": 1,
+      "largest_group_test": 300,
+      "largest_group_vulnerable": 300,
+      "vulnerable_rows_sharing_input_with_other_test_rows": 0
+    },
+    "40": {
+      "unique_test": 1700,
+      "unique_vulnerable": 1,
+      "largest_group_test": 300,
+      "largest_group_vulnerable": 300,
+      "vulnerable_rows_sharing_input_with_other_test_rows": 0
+    },
+    "115": {
+      "unique_test": 1701,
+      "unique_vulnerable": 2,
+      "largest_group_test": 162,
+      "largest_group_vulnerable": 162,
+      "vulnerable_rows_sharing_input_with_other_test_rows": 0
+    }
+  },
+  "full_vector_group_counts": [
+    162,
+    138
+  ],
+  "full_vector_differences": [
+    {
+      "index_zero_based": 66,
+      "feature": "HH_jit_L5_mean",
+      "values": [
+        1505913472.0,
+        1505913600.0
+      ]
+    },
+    {
+      "index_zero_based": 69,
+      "feature": "HH_jit_L3_mean",
+      "values": [
+        1505913472.0,
+        1505913600.0
+      ]
+    },
+    {
+      "index_zero_based": 72,
+      "feature": "HH_jit_L1_mean",
+      "values": [
+        1505913472.0,
+        1505913600.0
+      ]
+    },
+    {
+      "index_zero_based": 75,
+      "feature": "HH_jit_L0.1_mean",
+      "values": [
+        1505913472.0,
+        1505913600.0
+      ]
+    },
+    {
+      "index_zero_based": 78,
+      "feature": "HH_jit_L0.01_mean",
+      "values": [
+        1505913472.0,
+        1505913600.0
+      ]
+    }
+  ],
+  "shared_prompt_sha256": "adaed5110ad7fc057eedd936ea7bf2265422740f032922fdf2ba45e7f982e232",
+  "exact_prompt_group_equals_archived_300": true,
+  "shared_prompt_across_splits": {
+    "train": {
+      "rows": 816,
+      "label_counts": {
+        "1": 814,
+        "0": 2
+      }
+    },
+    "validation": {
+      "rows": 285,
+      "label_counts": {
+        "1": 285
+      }
+    },
+    "test": {
+      "rows": 300,
+      "label_counts": {
+        "1": 300
+      }
+    }
+  },
+  "test_source_rows_unique": 2000,
+  "failure_source_rows_unique": 300
+}

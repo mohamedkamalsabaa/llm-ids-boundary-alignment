@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/tokenizer.json",
+    "path": "audit/tokenizers/Qwen2.5-0.5B/tokenizer.json",
+    "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "bytes": 7031645
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/tokenizer_config.json",
+    "path": "audit/tokenizers/Qwen2.5-0.5B/tokenizer_config.json",
+    "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "bytes": 7305
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/vocab.json",
+    "path": "audit/tokenizers/Qwen2.5-0.5B/vocab.json",
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "bytes": 2776833
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/merges.txt",
+    "path": "audit/tokenizers/Qwen2.5-0.5B/merges.txt",
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "bytes": 1671839
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/config.json",
+    "path": "audit/tokenizers/Qwen2.5-0.5B/config.json",
+    "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+    "bytes": 659
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/1.5b-instruct/1/download/tokenizer.json",
+    "path": "audit/tokenizers/Qwen2.5-1.5B/tokenizer.json",
+    "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "bytes": 7031645
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/1.5b-instruct/1/download/tokenizer_config.json",
+    "path": "audit/tokenizers/Qwen2.5-1.5B/tokenizer_config.json",
+    "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "bytes": 7305
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/1.5b-instruct/1/download/vocab.json",
+    "path": "audit/tokenizers/Qwen2.5-1.5B/vocab.json",
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "bytes": 2776833
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/1.5b-instruct/1/download/merges.txt",
+    "path": "audit/tokenizers/Qwen2.5-1.5B/merges.txt",
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "bytes": 1671839
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/1.5b-instruct/1/download/config.json",
+    "path": "audit/tokenizers/Qwen2.5-1.5B/config.json",
+    "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "bytes": 660
+  }
+]

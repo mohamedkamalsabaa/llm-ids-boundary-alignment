@@ -1,0 +1,68 @@
+{
+  "model": "LLaMA-3.2-1B",
+  "seeds": [
+    42,
+    2024,
+    31337,
+    7,
+    123,
+    555,
+    999,
+    1337,
+    20250,
+    88
+  ],
+  "eps": 0.01,
+  "robust_threshold": 0.02,
+  "n_robust": 6,
+  "n_total": 10,
+  "rate": 0.6,
+  "wilson_95": [
+    0.3126695474501864,
+    0.8318224187964902
+  ],
+  "shape": "bimodal",
+  "largest_gap": 0.30060120240480964,
+  "clean_acc_range": [
+    0.9985,
+    0.999
+  ],
+  "separation_screen_exploratory": [
+    {
+      "candidate": "clean_acc",
+      "robust_mean": 0.9987499999999999,
+      "vuln_mean": 0.999,
+      "ranges_overlap": true
+    },
+    {
+      "candidate": "final_loss",
+      "robust_mean": 0.009706043203671773,
+      "vuln_mean": 0.034919644643863046,
+      "ranges_overlap": true
+    },
+    {
+      "candidate": "min_loss",
+      "robust_mean": 4.961093266805013e-06,
+      "vuln_mean": 8.283307154973348e-06,
+      "ranges_overlap": true
+    },
+    {
+      "candidate": "mean_loss_last3",
+      "robust_mean": 0.024459635300768747,
+      "vuln_mean": 0.03013100876576371,
+      "ranges_overlap": true
+    },
+    {
+      "candidate": "n_loss_below_1e4",
+      "robust_mean": 5.0,
+      "vuln_mean": 3.5,
+      "ranges_overlap": true
+    },
+    {
+      "candidate": "adapter_norm",
+      "robust_mean": 19.084736962647195,
+      "vuln_mean": 19.09178215086721,
+      "ranges_overlap": true
+    }
+  ]
+}

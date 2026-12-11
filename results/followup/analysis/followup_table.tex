@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{N-BaIoT follow-up on RTX 4090. Mean clean metrics and targeted ASR under the historical full-space reference at $\epsilon=0.01$.}
+\label{tab:followup}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrr}
+\hline
+Arm & $n$ & Acc. (\%) & Recall (\%) & ASR (\%) & $n_{>0}$ \\
+\hline
+Original & 10 & 99.895 & 99.800 & 9.018 & 3\\
+Group-disjoint & 10 & 84.875 & 69.750 & 0.000 & 0\\
+Matched-size & 6 & 99.883 & 99.783 & 20.045 & 4\\
+512 tokens & 10 & 99.805 & 99.610 & 15.057 & 5\\
+FP16 LoRA & 6 & 99.900 & 99.800 & 5.010 & 1\\
+\hline
+\end{tabular}
+
+\parbox{\columnwidth}{\scriptsize $n_{>0}$ counts adapters with nonzero targeted evasion. Group-disjoint models miss the 300-row cluster before perturbation; zero ASR does not indicate robust detection. All other arms detect all 300 cluster rows in every run.}
+\end{table}

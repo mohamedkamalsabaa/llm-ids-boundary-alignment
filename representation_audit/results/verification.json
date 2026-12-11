@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "original_files_unchanged": 131,
+  "original_results_files_unchanged": 85,
+  "split_fingerprint_checks": "all matched",
+  "full_attack_fingerprint_check": "matched",
+  "source_row_identity_disjoint_across_splits": true,
+  "cross_file_claims_verified": true
+}

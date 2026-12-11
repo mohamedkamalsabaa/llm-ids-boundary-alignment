@@ -1,0 +1,32 @@
+{
+  "completed": {
+    "group": 10,
+    "alternative": 0,
+    "matched": 6,
+    "device": 0,
+    "original": 10,
+    "context512": 10,
+    "fp16": 6
+  },
+  "planned": {
+    "group": 10,
+    "alternative": 10,
+    "matched": 6,
+    "device": 10,
+    "original": 10,
+    "context512": 10,
+    "fp16": 6
+  },
+  "pilot_expected": {
+    "original": [
+      7,
+      999
+    ],
+    "group": [
+      7,
+      999
+    ]
+  },
+  "pilot_complete": true,
+  "note": "Device arm is optional clean-generalization only when surrogate guard fails. Do not treat pilot or partial sweeps as complete. No independence-based significance inferred."
+}

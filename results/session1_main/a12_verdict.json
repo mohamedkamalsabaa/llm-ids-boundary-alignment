@@ -1,0 +1,25 @@
+{
+  "corpus": "RT-IoT2022",
+  "verdict": "confirmed (both halves)",
+  "per_corpus": [
+    {
+      "dataset": "N-BaIoT",
+      "ceiling": 0.996,
+      "jac": 0.9901960784313726,
+      "agr": 0.9965
+    },
+    {
+      "dataset": "RT-IoT2022",
+      "ceiling": 0.9905,
+      "jac": 0.05263157894736842,
+      "agr": 0.983
+    },
+    {
+      "dataset": "CICIoT2023",
+      "ceiling": 0.9035,
+      "jac": 0.028169014084507,
+      "agr": 0.922
+    }
+  ],
+  "stump_gap_third": 0.020500000000000074
+}

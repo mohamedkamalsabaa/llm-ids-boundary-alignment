@@ -1,0 +1,182 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any measurement in this cell",
+    "P1": "random-direction perturbation of equal per-entry magnitude yields evasion below one tenth of the surrogate-guided rate",
+    "P2": "under all five surrogate seeds, evasion(vulnerable) exceeds evasion(robust) by at least 0.1",
+    "P3": "the same ordering holds for every surrogate family tested",
+    "falsifiers": {
+      "P1": "random reaches 10% or more of the guided rate (the threshold stated in words; a looser 50% is reported as a landmark but is not the criterion)",
+      "P2": "any seed with gap below the threshold, or reversed",
+      "P3": "any family with gap below the threshold, or reversed"
+    },
+    "status_P3": "exploratory in scope: a different family changes the attack too",
+    "model": "LLaMA-3.2-1B",
+    "eps": 0.01,
+    "seed_robust": 88,
+    "seed_vulnerable": 7,
+    "surrogate_seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ]
+  },
+  "P1": false,
+  "P2": false,
+  "P3": false,
+  "random_ratio": 0.38666666666666666,
+  "verdict": "central claim does not survive attack regeneration",
+  "rows": [
+    {
+      "attack": "guided (reference surrogate)",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300,
+      "kind": "guided",
+      "surrogate": "rf_seed42",
+      "surrogate_evasion": 0.30060120240480964
+    },
+    {
+      "attack": "random dense (seed 0)",
+      "evasion_robust": 0.01603206412825651,
+      "flips_robust": 17,
+      "evasion_vulnerable": 0.1743486973947896,
+      "flips_vulnerable": 174,
+      "kind": "random_dense",
+      "surrogate": "rand_dense_0",
+      "surrogate_evasion": 0.2745490981963928
+    },
+    {
+      "attack": "random support (seed 0)",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.10821643286573146,
+      "flips_vulnerable": 108,
+      "kind": "random_support",
+      "surrogate": "rand_support_0",
+      "surrogate_evasion": 0.05410821643286573
+    },
+    {
+      "attack": "random dense (seed 1)",
+      "evasion_robust": 0.01503006012024048,
+      "flips_robust": 16,
+      "evasion_vulnerable": 0.20040080160320642,
+      "flips_vulnerable": 200,
+      "kind": "random_dense",
+      "surrogate": "rand_dense_1",
+      "surrogate_evasion": 0.2595190380761523
+    },
+    {
+      "attack": "random support (seed 1)",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.11623246492985972,
+      "flips_vulnerable": 116,
+      "kind": "random_support",
+      "surrogate": "rand_support_1",
+      "surrogate_evasion": 0.06012024048096192
+    },
+    {
+      "attack": "random dense (seed 2)",
+      "evasion_robust": 0.014028056112224449,
+      "flips_robust": 15,
+      "evasion_vulnerable": 0.19238476953907815,
+      "flips_vulnerable": 192,
+      "kind": "random_dense",
+      "surrogate": "rand_dense_2",
+      "surrogate_evasion": 0.27054108216432865
+    },
+    {
+      "attack": "random support (seed 2)",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.10721442885771543,
+      "flips_vulnerable": 107,
+      "kind": "random_support",
+      "surrogate": "rand_support_2",
+      "surrogate_evasion": 0.05110220440881764
+    },
+    {
+      "attack": "RF seed 11",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300,
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed11",
+      "surrogate_evasion": 0.0
+    },
+    {
+      "attack": "RF seed 22",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300,
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed22",
+      "surrogate_evasion": 0.30060120240480964
+    },
+    {
+      "attack": "RF seed 33",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300,
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed33",
+      "surrogate_evasion": 0.30060120240480964
+    },
+    {
+      "attack": "RF seed 44",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300,
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed44",
+      "surrogate_evasion": 0.30060120240480964
+    },
+    {
+      "attack": "RF seed 55",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.0,
+      "flips_vulnerable": 0,
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed55",
+      "surrogate_evasion": 0.30060120240480964
+    },
+    {
+      "attack": "ExtraTrees",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.0,
+      "flips_vulnerable": 0,
+      "kind": "surrogate_family",
+      "surrogate": "ExtraTrees",
+      "surrogate_evasion": 0.30060120240480964
+    },
+    {
+      "attack": "HistGB",
+      "evasion_robust": 0.0,
+      "flips_robust": 0,
+      "evasion_vulnerable": 0.0,
+      "flips_vulnerable": 0,
+      "kind": "surrogate_family",
+      "surrogate": "HistGB",
+      "surrogate_evasion": 1.0
+    },
+    {
+      "attack": "MLP",
+      "evasion_robust": 0.0,
+      "flips_robust": 1,
+      "evasion_vulnerable": 0.30060120240480964,
+      "flips_vulnerable": 300,
+      "kind": "surrogate_family",
+      "surrogate": "MLP",
+      "surrogate_evasion": 0.8917835671342685
+    }
+  ]
+}

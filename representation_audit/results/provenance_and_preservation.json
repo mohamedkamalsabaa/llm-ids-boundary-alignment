@@ -1,0 +1,11 @@
+{
+  "all_original_files_unchanged": true,
+  "original_file_count": 131,
+  "original_results_file_count": 85,
+  "original_code_zip_sha256": "7fce54b91dccd4b9b6b6dd8f4ecfb84bb1cb8889dba4318b2f150b2bee445856",
+  "dataset_zip_sha256": "3f133992eeefe5fc1c1ffcfcf09ce45e33eb3931b6523dd5b199f75acbbb2f00",
+  "dataset_zip_bytes": 1883141001,
+  "dataset_url": "https://www.kaggle.com/datasets/mkashifn/nbaiot-dataset",
+  "dataset_api": "https://www.kaggle.com/api/v1/datasets/download/mkashifn/nbaiot-dataset",
+  "manuscript_changed": false
+}

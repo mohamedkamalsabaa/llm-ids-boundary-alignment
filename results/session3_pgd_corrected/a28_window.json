@@ -1,0 +1,44 @@
+{
+  "probe_rows": 64,
+  "per_model": {
+    "Qwen2.5-0.5B": {
+      "n_probe": 64,
+      "visible_min": 7,
+      "visible_median": 9.0,
+      "visible_max": 9,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    },
+    "Qwen2.5-1.5B": {
+      "n_probe": 64,
+      "visible_min": 7,
+      "visible_median": 9.0,
+      "visible_max": 9,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    },
+    "LLaMA-3.2-1B": {
+      "n_probe": 64,
+      "visible_min": 10,
+      "visible_median": 11.0,
+      "visible_max": 11,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    }
+  },
+  "n_visible_min": 7,
+  "n_visible_max": 11,
+  "n_ambiguous": 4,
+  "n_features_total": 115,
+  "n_features_prompt": 40,
+  "rf_vis_acc": 0.996,
+  "rf_full_acc": 0.999,
+  "a5_delta_v": 0.0001,
+  "e1_REL_DELTA": 1e-05
+}

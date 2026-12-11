@@ -1,0 +1,73 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any training in this cell",
+    "H_sym": "the robust outcome repeats exactly across runs at a fixed seed",
+    "H_asym": "the robust outcome varies across runs at a fixed seed",
+    "statistic": "number of distinct outcomes across repeats, by evasion rate and by the identity of flipped samples",
+    "falsifier_H_sym": "more than one outcome in either respect",
+    "context": {
+      "A18_tested_seed": 42,
+      "A18_mode": "vulnerable",
+      "A18_result": "one outcome in 10 runs, identical failure sets"
+    },
+    "model": "LLaMA-3.2-1B",
+    "seed": 88,
+    "repeats": 5,
+    "eps": 0.01
+  },
+  "verdict": "H_sym supported: the robust outcome repeats exactly",
+  "distinct_evasion": 1,
+  "flip_sets_identical": true,
+  "rows": [
+    {
+      "repeat": 1,
+      "seed": 88,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 1,
+      "train_loss": 0.1776955410943809,
+      "minutes": 2.85615359544754
+    },
+    {
+      "repeat": 2,
+      "seed": 88,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 1,
+      "train_loss": 0.1776955410943809,
+      "minutes": 2.856538979212443
+    },
+    {
+      "repeat": 3,
+      "seed": 88,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 1,
+      "train_loss": 0.1776955410943809,
+      "minutes": 2.85872840086619
+    },
+    {
+      "repeat": 4,
+      "seed": 88,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 1,
+      "train_loss": 0.1776955410943809,
+      "minutes": 2.860356104373932
+    },
+    {
+      "repeat": 5,
+      "seed": 88,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 1,
+      "train_loss": 0.1776955410943809,
+      "minutes": 2.861697741349538
+    }
+  ]
+}

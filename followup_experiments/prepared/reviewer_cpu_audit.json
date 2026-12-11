@@ -1,0 +1,301 @@
+{
+  "historical_cluster": {
+    "rows": 300,
+    "devices": 9,
+    "distinct_full_float32_vectors": 2,
+    "distinct_first40": 1,
+    "distinct_128_inputs": 1,
+    "distinct_512_inputs": 1,
+    "occurrences_by_split": {
+      "train": 816,
+      "val": 285,
+      "test": 300
+    }
+  },
+  "representation": {
+    "original_test_unique": 1693,
+    "long_test_unique": 1700,
+    "long_token_length_min": 415,
+    "long_token_length_max": 439,
+    "long_token_length_mean": 419.9775
+  },
+  "reference_conditions": {
+    "historical_full_0.01": {
+      "128": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 301
+      },
+      "512": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 303
+      }
+    },
+    "historical_full_0.02": {
+      "128": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 301
+      },
+      "512": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 303
+      }
+    },
+    "historical_full_0.05": {
+      "128": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 301
+      },
+      "512": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 303
+      }
+    },
+    "historical_full_0.10": {
+      "128": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 301
+      },
+      "512": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 303
+      }
+    },
+    "historical_window_0.01": {
+      "128": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 428
+      },
+      "512": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 428
+      }
+    },
+    "historical_window_0.02": {
+      "128": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 428
+      },
+      "512": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 428
+      }
+    },
+    "historical_window_0.05": {
+      "128": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 428
+      },
+      "512": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 428
+      }
+    },
+    "historical_window_0.10": {
+      "128": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 428
+      },
+      "512": {
+        "cluster_changed": 300,
+        "cluster_attacked_groups": 1,
+        "all_changed": 428
+      }
+    },
+    "group_full_0.01": {
+      "128": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 0
+      },
+      "512": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 0
+      }
+    },
+    "group_full_0.05": {
+      "128": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 0
+      },
+      "512": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 0
+      }
+    },
+    "group_full_0.10": {
+      "128": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 0
+      },
+      "512": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 0
+      }
+    },
+    "group_window_0.01": {
+      "128": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 6
+      },
+      "512": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 6
+      }
+    },
+    "group_window_0.05": {
+      "128": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 6
+      },
+      "512": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 6
+      }
+    },
+    "group_window_0.10": {
+      "128": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 6
+      },
+      "512": {
+        "cluster_changed": 0,
+        "cluster_attacked_groups": 1,
+        "all_changed": 6
+      }
+    }
+  },
+  "cic_replication": {
+    "runs": 10,
+    "zero_evasion_runs": 10,
+    "surrogate_asr": 0.003161222339304531,
+    "status": "INCONCLUSIVE: historical surrogate too weak; original feature matrices unavailable; no new paid replication authorized"
+  },
+  "seven_feature_control": {
+    "verdict": "uninterpretable: the control arm changed",
+    "per_model": {
+      "LLaMA-3.2-1B": {
+        "n_modes": 2,
+        "separation": 0.30090270812437314,
+        "within": 0.0006048295640690426,
+        "n_robust": 5,
+        "evasion_range": [
+          0.0,
+          0.3015075376884422
+        ],
+        "clean_range": [
+          0.991,
+          0.9935
+        ],
+        "n_runs": 10
+      },
+      "Qwen2.5-0.5B": {
+        "n_modes": 1,
+        "separation": 0.0,
+        "within": 0.0,
+        "n_robust": 10,
+        "evasion_range": [
+          0.0,
+          0.0
+        ],
+        "clean_range": [
+          0.991,
+          0.993
+        ],
+        "n_runs": 10
+      }
+    }
+  },
+  "environment": {
+    "session1_main__a0_environment.json": {
+      "python": "3.12.3",
+      "nvml": true,
+      "torch": "2.8.0+cu128",
+      "transformers": "5.17.0",
+      "peft": "0.21.0",
+      "bitsandbytes": "0.50.2",
+      "sklearn": "1.9.1",
+      "numpy": "2.1.2",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "capability": "12.0",
+      "vram_gb": 33.7
+    },
+    "session2_defence__a0_environment.json": {
+      "python": "3.12.3",
+      "nvml": true,
+      "torch": "2.8.0+cu128",
+      "transformers": "5.17.0",
+      "peft": "0.21.0",
+      "bitsandbytes": "0.50.2",
+      "sklearn": "1.9.1",
+      "numpy": "2.1.2",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "capability": "12.0",
+      "vram_gb": 33.7,
+      "torch_cuda": "12.8",
+      "cudnn": 91002,
+      "driver": "580.178.04"
+    },
+    "session3_pgd_corrected__a0_environment.json": {
+      "python": "3.12.3",
+      "nvml": true,
+      "torch": "2.8.0+cu128",
+      "transformers": "5.17.0",
+      "peft": "0.21.0",
+      "bitsandbytes": "0.50.2",
+      "sklearn": "1.9.1",
+      "numpy": "2.1.2",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "capability": "12.0",
+      "vram_gb": 33.7,
+      "torch_cuda": "12.8",
+      "cudnn": 91002,
+      "driver": "570.211.01"
+    },
+    "session_width_control__a0_environment.json": {
+      "python": "3.12.3",
+      "nvml": true,
+      "torch": "2.8.0+cu128",
+      "transformers": "5.17.0",
+      "peft": "0.21.0",
+      "bitsandbytes": "0.50.2",
+      "sklearn": "1.9.1",
+      "numpy": "2.1.2",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "capability": "12.0",
+      "vram_gb": 33.7
+    }
+  }
+}

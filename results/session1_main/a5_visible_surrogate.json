@@ -1,0 +1,88 @@
+{
+  "n_visible_min": 7,
+  "n_visible_max": 11,
+  "n_features": 115,
+  "scale_mode": "prop",
+  "rel_delta_full_space": 1e-05,
+  "rel_delta_visible_space": 1e-05,
+  "probe_sweep_visible": [
+    {
+      "rel_delta": 1e-05,
+      "density_masked": 0.16785714285714284,
+      "density_all": 0.16785714285714284
+    },
+    {
+      "rel_delta": 0.0001,
+      "density_masked": 0.18857142857142858,
+      "density_all": 0.18857142857142858
+    },
+    {
+      "rel_delta": 0.001,
+      "density_masked": 0.2007142857142857,
+      "density_all": 0.2007142857142857
+    },
+    {
+      "rel_delta": 0.01,
+      "density_masked": 0.23285714285714285,
+      "density_all": 0.23285714285714285
+    },
+    {
+      "rel_delta": 0.1,
+      "density_masked": 0.36142857142857143,
+      "density_all": 0.36142857142857143
+    }
+  ],
+  "signal_by_subset": [
+    {
+      "subset": "full (115)",
+      "n_features": 115,
+      "acc": 0.999,
+      "f1": 0.998998998998999
+    },
+    {
+      "subset": "visible (7)",
+      "n_features": 7,
+      "acc": 0.996,
+      "f1": 0.996
+    },
+    {
+      "subset": "hidden (104)",
+      "n_features": 104,
+      "acc": 0.999,
+      "f1": 0.998998998998999
+    }
+  ],
+  "eps_effective_visible": 0.01,
+  "per_model_visibility": {
+    "Qwen2.5-0.5B": {
+      "n_probe": 64,
+      "visible_min": 7,
+      "visible_median": 9.0,
+      "visible_max": 9,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    },
+    "Qwen2.5-1.5B": {
+      "n_probe": 64,
+      "visible_min": 7,
+      "visible_median": 9.0,
+      "visible_max": 9,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    },
+    "LLaMA-3.2-1B": {
+      "n_probe": 64,
+      "visible_min": 10,
+      "visible_median": 11.0,
+      "visible_max": 11,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    }
+  }
+}

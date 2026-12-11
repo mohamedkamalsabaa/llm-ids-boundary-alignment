@@ -1,0 +1,3 @@
+dataset,window,rf_acc,within_disagreement,across_disagreement,n_qualified,excluded
+N-BaIoT,7,0.9965,0.0004999999999999449,0.0030000000000000027,6,[]
+CICIoT2023,11,0.9015,0.01874999999999999,0.05525000000000002,5,['SVM(rbf)']

@@ -1,0 +1,46 @@
+{
+  "status": "pre-registered, written before any training in this cell",
+  "H_window": "the bimodality is produced by the features LLaMA reads and Qwen does not; restricting both to the shared width gives a single mode for LLaMA",
+  "H_other": "the bimodality survives the restriction",
+  "design": {
+    "arm1": "LLaMA-3.2-1B, prompt restricted to 7 features",
+    "arm2": "Qwen2.5-0.5B, same restriction (control)"
+  },
+  "primary_statistic": "number of modes by the A13 criterion: largest gap between sorted evasion values against the widest within-group spread",
+  "falsifier_H_window": "LLaMA still shows two modes under the restriction",
+  "control_check": "Qwen's behaviour must be materially unchanged; if it is not, the restriction perturbs more than width and neither arm is interpretable",
+  "baseline": {
+    "llama_unrestricted": "bimodal, 0.000000 or 0.300601, 20 runs",
+    "qwen_unrestricted": "single mode, 0.3009-0.3018, 10 runs",
+    "a6_finding": "LLaMA unaffected when the attack is confined to the shared 7 features, loses 0.15 when it reaches all 10"
+  },
+  "k_matched": 7,
+  "seeds": [
+    42,
+    2024,
+    31337,
+    7,
+    123,
+    555,
+    999,
+    1337,
+    20250,
+    88
+  ],
+  "eps": 0.01,
+  "hardware_check": {
+    "enabled": true,
+    "reference_gpu": "force-check",
+    "seeds_robust_on_reference": [
+      999,
+      1337,
+      31337
+    ],
+    "seeds_vulnerable_on_reference": [
+      7,
+      42,
+      20250
+    ],
+    "rule": "if both outcomes reappear at full width, the restriction arms are interpretable; if only one appears, they are not, and the hardware is reported as a factor"
+  }
+}

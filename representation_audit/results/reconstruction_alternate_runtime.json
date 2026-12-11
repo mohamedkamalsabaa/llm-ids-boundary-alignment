@@ -1,0 +1,29 @@
+{
+  "hashes": {
+    "X_train": "699c5d00e266c70006b3a41945dc6b68790d3e9b04326684937d4edadd18a070",
+    "X_test": "a5f2745684f504722e556f5450eced2bda6e0f5c98b429b37847d941ea8d9b6e",
+    "y_test": "d99777cae527bd90ab0184b45d1d9cd7694da8f7d8c2e97e92618d4a13fc252a"
+  },
+  "archived_hash_matches": {
+    "X_train": true,
+    "X_test": true,
+    "y_test": true
+  },
+  "source_rows": 7062606,
+  "source_csv_count": 89,
+  "source_label_counts": [
+    555932,
+    6506674
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0"
+  },
+  "split_counts": {
+    "train": 6000,
+    "validation": 2000,
+    "test": 2000
+  }
+}

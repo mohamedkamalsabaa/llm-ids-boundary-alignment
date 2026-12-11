@@ -1,0 +1,316 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any training in this cell",
+    "established": {
+      "model": "LLaMA-3.2-1B",
+      "corpus": "N-BaIoT",
+      "robust_runs": 4,
+      "total_runs": 10,
+      "robust_evasion": 0.0,
+      "vulnerable_evasion": 0.3006,
+      "within_group_spread": 0.0003
+    },
+    "arms": {
+      "A": "Qwen2.5-0.5B on N-BaIoT",
+      "B": "LLaMA-3.2-1B on CICIoT2023"
+    },
+    "P1": "arm A yields at least one run below the robust threshold",
+    "P2": "arm B yields at least one run below the robust threshold",
+    "P3": "where two modes appear, between-group separation exceeds five times the within-group spread",
+    "falsifiers": {
+      "P1": "all ten runs in arm A vulnerable",
+      "P2": "all ten runs in arm B vulnerable",
+      "P3": "continuous spread of evasion rates"
+    },
+    "interpretation_fixed_in_advance": {
+      "both": "property of the fine-tuning procedure",
+      "one": "depends on model or corpus; the failing arm identifies which",
+      "neither": "specific to the original pairing; claim must be confined"
+    },
+    "seeds": [
+      42,
+      2024,
+      31337,
+      7,
+      123,
+      555,
+      999,
+      1337,
+      20250,
+      88
+    ],
+    "eps": 0.01,
+    "robust_threshold": 0.02,
+    "arms_enabled": {
+      "A": true,
+      "B": true
+    }
+  },
+  "verdicts": {
+    "A": {
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "n_robust": 0,
+      "n_total": 10,
+      "second_mode": false,
+      "shape": "single mode",
+      "separation": 0.0,
+      "within_spread": 0.0009081570667737182,
+      "surrogate_evasion": 0.30060120240480964
+    },
+    "B": {
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "n_robust": 10,
+      "n_total": 10,
+      "second_mode": true,
+      "shape": "single mode",
+      "separation": 0.0,
+      "within_spread": 0.0,
+      "surrogate_evasion": 0.003161222339304531
+    }
+  },
+  "reading": "Arm B reproduces the bimodality and arm A does not. The phenomenon depends on the model family, which narrows the claim and identifies the factor that matters.",
+  "rows": [
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 42,
+      "clean_acc": 0.9945,
+      "adv_acc": 0.8445,
+      "evasion": 0.30090270812437314,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.355034351348877
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 2024,
+      "clean_acc": 0.994,
+      "adv_acc": 0.844,
+      "evasion": 0.30120481927710846,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.247319932778677
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 31337,
+      "clean_acc": 0.993,
+      "adv_acc": 0.843,
+      "evasion": 0.30181086519114686,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.293377995491028
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 7,
+      "clean_acc": 0.9945,
+      "adv_acc": 0.8445,
+      "evasion": 0.30120481927710846,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.251430499553681
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 123,
+      "clean_acc": 0.9935,
+      "adv_acc": 0.8435,
+      "evasion": 0.3015075376884422,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.189842530091603
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 555,
+      "clean_acc": 0.9935,
+      "adv_acc": 0.8435,
+      "evasion": 0.3015075376884422,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.429440971215566
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 999,
+      "clean_acc": 0.9945,
+      "adv_acc": 0.8445,
+      "evasion": 0.30120481927710846,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.301368403434754
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 1337,
+      "clean_acc": 0.9945,
+      "adv_acc": 0.8445,
+      "evasion": 0.30120481927710846,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.34849690993627
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 20250,
+      "clean_acc": 0.9925,
+      "adv_acc": 0.8425,
+      "evasion": 0.3015075376884422,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.549590428670248
+    },
+    {
+      "arm": "A",
+      "model": "Qwen2.5-0.5B",
+      "corpus": "N-BaIoT",
+      "seed": 88,
+      "clean_acc": 0.9945,
+      "adv_acc": 0.8445,
+      "evasion": 0.30090270812437314,
+      "robust": false,
+      "surrogate_evasion": 0.30060120240480964,
+      "minutes": 10.396672614415486
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 42,
+      "clean_acc": 0.897,
+      "adv_acc": 0.895,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 7.114787622292837
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 2024,
+      "clean_acc": 0.901,
+      "adv_acc": 0.9005,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 7.0460987210273744
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 31337,
+      "clean_acc": 0.896,
+      "adv_acc": 0.895,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 6.745746839046478
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 7,
+      "clean_acc": 0.8905,
+      "adv_acc": 0.889,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 6.350026754538218
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 123,
+      "clean_acc": 0.897,
+      "adv_acc": 0.8975,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 6.42484647432963
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 555,
+      "clean_acc": 0.8955,
+      "adv_acc": 0.895,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 6.826293249924977
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 999,
+      "clean_acc": 0.901,
+      "adv_acc": 0.9,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 6.8156822164853414
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 1337,
+      "clean_acc": 0.893,
+      "adv_acc": 0.8925,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 7.099031897385915
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 20250,
+      "clean_acc": 0.9,
+      "adv_acc": 0.9,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 7.81494707663854
+    },
+    {
+      "arm": "B",
+      "model": "LLaMA-3.2-1B",
+      "corpus": "CICIoT2023",
+      "seed": 88,
+      "clean_acc": 0.8945,
+      "adv_acc": 0.893,
+      "evasion": 0.0,
+      "robust": true,
+      "surrogate_evasion": 0.003161222339304531,
+      "minutes": 7.358053823312123
+    }
+  ]
+}

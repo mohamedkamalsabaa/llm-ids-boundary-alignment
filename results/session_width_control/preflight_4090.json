@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "X_test": "a5f2745684f50472",
+  "y_test": "d99777cae527bd90",
+  "X_train": "699c5d00e266c700",
+  "adv": "00ff43126b8a80ac",
+  "rel_delta": 1e-05,
+  "surrogate_evasion": 0.30060120240480964,
+  "attack_identical": true
+}

@@ -1,0 +1,33 @@
+{
+  "release": "computer-networks",
+  "verification": {
+    "historical_evidence_checks": 113,
+    "followup_checks": 48973,
+    "followup_hash_comparisons": 396,
+    "followup_attack_evaluations": 616,
+    "new_training_runs_in_archive": 42,
+    "regenerated_csv_matches": 7,
+    "weight_screen_familywise_p": 0.65,
+    "verification_exit_code": 0,
+    "rf_sampling_unit_tests_passed": 2,
+    "full_corpus_rf_replay_performed": false,
+    "new_gpu_training_or_inference_performed": false,
+    "raw_adapter_weights_reloaded": false,
+    "python_sources_syntax_checked": 68
+  },
+  "manuscript": {
+    "pages": 9,
+    "figures": 3,
+    "tables": 5,
+    "bibliography_entries": 37,
+    "undefined_citations_or_references": false,
+    "compilation_exit_code": 0
+  },
+  "notes": [
+    "Historical execution sources and evidence retain their original checksums.",
+    "The full source dataset, base models, and adapter weight binaries are not bundled.",
+    "Host Python emitted unrelated spreadsheet runtime startup warnings; the verifier exited successfully.",
+    "LaTeX retains an inherited CAS title-box warning. The rendered title page and table layouts were visually checked.",
+    "The original historical VALIDATION.json is preserved; this report concerns the current packaging and CPU verification."
+  ]
+}

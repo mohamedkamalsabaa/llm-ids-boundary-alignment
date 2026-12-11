@@ -1,0 +1,16 @@
+{
+  "CICIoT2023_group_assignments.npz": "ea922d3cca47cfa3a3504440bc4729c13045ac9d5cdb6a4e4ded18299c3dfc04",
+  "CICIoT2023_new_split.npz": "d2a5775cdfab9402b2bdab7acdd48523149d9e53a8a80854b4d02d5df075be98",
+  "DONE.json": "4faa3d2fcbddaa00a499c03d021ba6cb48b1a010e1ed3013d6f92ca3e21c0fbf",
+  "N-BaIoT_group_assignments.npz": "638105b68a3d8b57342a3227f61e177b00b198bca4a47f8a35c10afe02c42188",
+  "RT-IoT2022_group_assignments.npz": "78dd4e1a741f9f3e4eb342ed23b59517f8407650cd3753d0422e44ef4f914c40",
+  "RT-IoT2022_new_split.npz": "05b28157a05dc7cc0a56b19b350c3eba3a50f2a4b9a37ba12492d29c5760305a",
+  "baseline_check.json": "7783f0a4c28b361ce79fabd18f685af929497a7f23075e9d668d146066209abd",
+  "collision_sensitivity.csv": "db10efe010cb7fb2d38f84f015c7263e905654451f47cbe4cca791ff17b27be5",
+  "configurations.json": "fe1c89bfeab96f672597d3817588b7c181756b9ee6c9f42436e6bc089f9480b3",
+  "data_provenance.json": "e863b277b4ee602e9c814f379959366254ebaebfd5ed98421c85715c8809b66b",
+  "environment.json": "304962126965a6cf717d6205461f291f6779cc7480e857418064f97df4e0486e",
+  "mixed_label_collisions.csv": "576f25947dfa697e2f36613ae80fb876d99d55fd80acb0191e78aeb51b0996dd",
+  "split_overlap.csv": "3d27020e69f21d8b9cdc6ce447637af5a906ec1ca220db4f95ca6c8b6ede2482",
+  "tokenizer_provenance.json": "204fffdd779ca8bdc5c8997a3b72fad8598cf1fc3c3fe344d66b88bdf503ded6"
+}
