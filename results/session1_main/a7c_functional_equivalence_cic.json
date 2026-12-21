@@ -1,0 +1,56 @@
+{
+  "windows": {
+    "Qwen2.5-0.5B": 10,
+    "Qwen2.5-1.5B": 10,
+    "LLaMA-3.2-1B": 14
+  },
+  "eps": 0.01,
+  "scale_mode": "prop",
+  "rows": [
+    {
+      "model": "Qwen2.5-0.5B",
+      "window": 10,
+      "surrogate_acc": 0.902,
+      "model_acc": 0.8855,
+      "agreement_clean": 0.9295,
+      "kappa_clean": 0.8589012308616031,
+      "agreement_adv": 0.928,
+      "kappa_adv": 0.855963702853119,
+      "flips_surrogate": 28,
+      "flips_model": 39,
+      "flips_shared": 3,
+      "jaccard_flips": 0.046875,
+      "frac_of_surrogate_flips": 0.10714285714285714
+    },
+    {
+      "model": "Qwen2.5-1.5B",
+      "window": 10,
+      "surrogate_acc": 0.902,
+      "model_acc": 0.871,
+      "agreement_clean": 0.902,
+      "kappa_clean": 0.8044380587484036,
+      "agreement_adv": 0.8965,
+      "kappa_adv": 0.7937190952340143,
+      "flips_surrogate": 28,
+      "flips_model": 45,
+      "flips_shared": 2,
+      "jaccard_flips": 0.028169014084507043,
+      "frac_of_surrogate_flips": 0.07142857142857142
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "window": 14,
+      "surrogate_acc": 0.906,
+      "model_acc": 0.885,
+      "agreement_clean": 0.922,
+      "kappa_clean": 0.8440673628992276,
+      "agreement_adv": 0.9185,
+      "kappa_adv": 0.8371260644261341,
+      "flips_surrogate": 37,
+      "flips_model": 18,
+      "flips_shared": 1,
+      "jaccard_flips": 0.018518518518518517,
+      "frac_of_surrogate_flips": 0.02702702702702703
+    }
+  ]
+}

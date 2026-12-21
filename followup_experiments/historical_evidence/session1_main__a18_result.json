@@ -1,0 +1,307 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any training in this cell",
+    "H_seed": "outcome is a deterministic function of the seed",
+    "H_run": "outcome varies between runs at a fixed seed",
+    "design": {
+      "arm1": "seed 42 repeated 5x, default backend",
+      "arm2": "seed 42 repeated 5x, deterministic kernels"
+    },
+    "primary_statistic": "number of distinct outcomes within an arm, by evasion rate and by failure-set identity",
+    "falsifier_H_seed": "any arm produces more than one outcome",
+    "motivating_observation": {
+      "sweep_1_robust": [
+        31337,
+        1337,
+        999,
+        555
+      ],
+      "sweep_2_robust": [
+        2024,
+        31337,
+        999,
+        123,
+        1337,
+        88
+      ],
+      "seeds_that_changed_side": [
+        555,
+        88,
+        123,
+        2024
+      ],
+      "evasion_values_both_sweeps": [
+        0.0,
+        0.3006012024048096
+      ]
+    },
+    "model": "LLaMA-3.2-1B",
+    "eps": 0.01,
+    "robust_threshold": 0.02
+  },
+  "verdict": "H_seed: the outcome is constant at a fixed seed within this session",
+  "per_arm": {
+    "default": {
+      "distinct_evasion_values": [
+        0.300601
+      ],
+      "n_distinct": 1,
+      "robust": 0,
+      "total": 5,
+      "clean_acc_range": [
+        0.999,
+        0.999
+      ],
+      "all_failure_sets_identical": true,
+      "pairwise": [
+        {
+          "a": 1,
+          "b": 2,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 1,
+          "b": 4,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 1,
+          "b": 5,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 2,
+          "b": 3,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 2,
+          "b": 5,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 3,
+          "b": 4,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 4,
+          "b": 5,
+          "identical": true,
+          "jaccard": 1.0
+        }
+      ]
+    },
+    "deterministic": {
+      "distinct_evasion_values": [
+        0.300601
+      ],
+      "n_distinct": 1,
+      "robust": 0,
+      "total": 5,
+      "clean_acc_range": [
+        0.999,
+        0.999
+      ],
+      "all_failure_sets_identical": true,
+      "pairwise": [
+        {
+          "a": 1,
+          "b": 2,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 1,
+          "b": 4,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 1,
+          "b": 5,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 2,
+          "b": 3,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 2,
+          "b": 5,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 3,
+          "b": 4,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "identical": true,
+          "jaccard": 1.0
+        },
+        {
+          "a": 4,
+          "b": 5,
+          "identical": true,
+          "jaccard": 1.0
+        }
+      ]
+    }
+  },
+  "rows": [
+    {
+      "arm": "default",
+      "repeat": 1,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 7.436560710271199
+    },
+    {
+      "arm": "default",
+      "repeat": 2,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 7.444042110443116
+    },
+    {
+      "arm": "default",
+      "repeat": 3,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 7.333673246701559
+    },
+    {
+      "arm": "default",
+      "repeat": 4,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 7.183703343073527
+    },
+    {
+      "arm": "default",
+      "repeat": 5,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 7.204449534416199
+    },
+    {
+      "arm": "deterministic",
+      "repeat": 1,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 10.827879671255747
+    },
+    {
+      "arm": "deterministic",
+      "repeat": 2,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 10.627240971724193
+    },
+    {
+      "arm": "deterministic",
+      "repeat": 3,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 10.020309011141459
+    },
+    {
+      "arm": "deterministic",
+      "repeat": 4,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 10.130309855937957
+    },
+    {
+      "arm": "deterministic",
+      "repeat": 5,
+      "seed": 42,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "robust": false,
+      "n_flips": 300,
+      "adapter_norm": 19.10346659361626,
+      "minutes": 10.4598565975825
+    }
+  ]
+}

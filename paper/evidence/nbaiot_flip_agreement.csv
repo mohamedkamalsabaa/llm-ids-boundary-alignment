@@ -1,0 +1,4 @@
+model,window,flips_surrogate,flips_model,flips_shared,jaccard_flips
+Qwen2.5-0.5B,7,303,306,303,0.9901960784313726
+Qwen2.5-1.5B,7,303,306,303,0.9901960784313726
+LLaMA-3.2-1B,10,300,300,300,1.0

@@ -1,0 +1,20 @@
+{
+  "source_zip": "llm-ids-boundary-alignment-v36-clean.zip",
+  "sha256": "2df816f4e7f39475760672c5343ced1d33f75c6ab06a2801be4e05f5b6f77810",
+  "files": {
+    "code/cell_A13_seed_distribution.py": "1254384e997fb183078c6214f75689cdb14deee137de04f2e7c7692014d9d101",
+    "code/cell_A2_scale_aware.py": "5a63aae4e1a2f40cc2509ef01fe2aabd67d7776eefb820cfc24324f0d8485f91",
+    "code/cell_A18_determinism.py": "0f374f31e15c2eba29a4c09bf3e1e75a53da8349f60261db16040f0cea8b8c5a",
+    "code/cell_A25_window_matched_attack.py": "8fe9aa9b730f5cb8bf182c6fc282b996a97dfe37c215cc52999739b4cd934ee0",
+    "notebooks/defence_and_controls.ipynb": "92cc16f414353cd9662fb03fea1a1d38043083eae9e0cbe62d800e89f1002683",
+    "results/session1_main/a13_seed_distribution.csv": "337ce95404d5caa4090631cac147675947ef589dd0a0f0f8e05209b8be14df43",
+    "results/session1_main/a18_prediction.json": "49b870cacad6b685ad5f4278f7e91c66a85154ce1000028c906aba30f9b43fa9",
+    "results/session_width_control/a20_partial_hardware_check.csv": "562a8a44aee94276626a8c08285487f87c94e816d168c6ff02a25f03ea027c45",
+    "representation_audit/results/verified_split.npz": "785f3893ea271ecc6703a39b966f663399f4bbf4c297057d0aec420cbdc93fea",
+    "representation_audit/results/reconstructed_attacks.npz": "574ff8a121d2567bdcdd3c7ac0da9cbf63d11a1b85926924393a2f17620f56d4",
+    "representation_audit/results/split_provenance.csv": "a6e7481a7b9cf889a6ff5b49d3c07a2dc6da38b5e5057586a953d89b847bc1e7",
+    "representation_audit/results/LLaMA-3.2-1B_test_tokens.npz": "364114b81deed1e97b9eaaa9c32d4e7781d44e559ca8857f568ffae98ae5e7bc",
+    "results/session2_defence/a26_flip_sets.npz": "bf8df787ea08b55562f0e1ede65c8e94ae6e8f195f0eefbb6b576b3f1665242d"
+  },
+  "tokenizer_json_sha256": "bbc1904d35169c542dffbe1f7589a5994ec7426d9e5b609d07bab876f32e97ab"
+}

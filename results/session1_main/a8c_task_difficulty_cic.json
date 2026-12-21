@@ -1,0 +1,58 @@
+{
+  "window": 10,
+  "ladder": [
+    {
+      "classifier": "majority class",
+      "acc": 0.5,
+      "f1": 0.0,
+      "gap_to_rf": -0.402
+    },
+    {
+      "classifier": "decision stump (depth 1)",
+      "acc": 0.7805,
+      "f1": 0.77147319104633,
+      "gap_to_rf": -0.12150000000000005
+    },
+    {
+      "classifier": "decision tree (depth 2)",
+      "acc": 0.8345,
+      "f1": 0.8370260955194485,
+      "gap_to_rf": -0.0675
+    },
+    {
+      "classifier": "decision tree (depth 3)",
+      "acc": 0.836,
+      "f1": 0.8474418604651163,
+      "gap_to_rf": -0.06600000000000006
+    },
+    {
+      "classifier": "logistic regression",
+      "acc": 0.7265,
+      "f1": 0.6976229961304589,
+      "gap_to_rf": -0.1755
+    },
+    {
+      "classifier": "random forest (100)",
+      "acc": 0.902,
+      "f1": 0.9006085192697769,
+      "gap_to_rf": 0.0
+    }
+  ],
+  "ceiling": 0.902,
+  "stump_feature": "Header_Length",
+  "stump_threshold": 41903.009765625,
+  "forest_importances": {
+    "Header_Length": 0.26225929608773774,
+    "flow_duration": 0.26143518131166527,
+    "Protocol Type": 0.12336758369378084,
+    "Duration": 0.116930638794419,
+    "Srate": 0.11319870854051389,
+    "Rate": 0.11267298450931988,
+    "syn_flag_number": 0.007918848353508472,
+    "rst_flag_number": 0.0020498124961432582,
+    "fin_flag_number": 0.00016694621291181015,
+    "Drate": 0.0
+  },
+  "tree_depth_median": 27,
+  "verdict": "non-trivial"
+}

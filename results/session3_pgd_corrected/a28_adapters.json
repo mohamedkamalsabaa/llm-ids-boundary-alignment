@@ -1,0 +1,19 @@
+{
+  "adapters_are_the_study_s": true,
+  "verified_sha16": {
+    "Qwen2.5-0.5B": "9ddae893889f29af",
+    "Qwen2.5-1.5B": "4cc9cd995d867794",
+    "LLaMA-3.2-1B": "2b1c05042231a5f2"
+  },
+  "clean_accuracy": {
+    "Qwen2.5-0.5B": 0.9935,
+    "Qwen2.5-1.5B": 0.994,
+    "LLaMA-3.2-1B": 0.999
+  },
+  "clean_drift": [],
+  "lora_paths": {
+    "Qwen2.5-0.5B": "/kaggle/working/study_adapters/lora_Qwen2-5-0-5B",
+    "Qwen2.5-1.5B": "/kaggle/working/study_adapters/lora_Qwen2-5-1-5B",
+    "LLaMA-3.2-1B": "/kaggle/working/study_adapters/lora_LLaMA-3-2-1B"
+  }
+}

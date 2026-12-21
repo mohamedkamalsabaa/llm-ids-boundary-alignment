@@ -1,0 +1,308 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any training in this cell",
+    "H_window": "the bimodality is produced by the features LLaMA reads and Qwen does not; restricting both to the shared width gives a single mode for LLaMA",
+    "H_other": "the bimodality survives the restriction",
+    "design": {
+      "arm1": "LLaMA-3.2-1B, prompt restricted to 7 features",
+      "arm2": "Qwen2.5-0.5B, same restriction (control)"
+    },
+    "primary_statistic": "number of modes by the A13 criterion: largest gap between sorted evasion values against the widest within-group spread",
+    "falsifier_H_window": "LLaMA still shows two modes under the restriction",
+    "control_check": "Qwen's behaviour must be materially unchanged; if it is not, the restriction perturbs more than width and neither arm is interpretable",
+    "baseline": {
+      "llama_unrestricted": "bimodal, 0.000000 or 0.300601, 20 runs",
+      "qwen_unrestricted": "single mode, 0.3009-0.3018, 10 runs",
+      "a6_finding": "LLaMA unaffected when the attack is confined to the shared 7 features, loses 0.15 when it reaches all 10"
+    },
+    "k_matched": 7,
+    "seeds": [
+      42,
+      2024,
+      31337,
+      7,
+      123,
+      555,
+      999,
+      1337,
+      20250,
+      88
+    ],
+    "eps": 0.01,
+    "hardware_check": {
+      "enabled": true,
+      "reference_gpu": "force-check",
+      "seeds_robust_on_reference": [
+        999,
+        1337,
+        31337
+      ],
+      "seeds_vulnerable_on_reference": [
+        7,
+        42,
+        20250
+      ],
+      "rule": "if both outcomes reappear at full width, the restriction arms are interpretable; if only one appears, they are not, and the hardware is reported as a factor"
+    }
+  },
+  "verdict": "uninterpretable: the control arm changed",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "hardware_check_passed": true,
+  "k_matched": 7,
+  "visibility": {
+    "LLaMA-3.2-1B": {
+      "n_probe": 64,
+      "visible_min": 7,
+      "visible_median": 7.0,
+      "visible_max": 7,
+      "tokens_median": 83.0,
+      "tokens_max": 87,
+      "n_features_total": 115,
+      "n_features_prompt": 7
+    },
+    "Qwen2.5-0.5B": {
+      "n_probe": 64,
+      "visible_min": 7,
+      "visible_median": 7.0,
+      "visible_max": 7,
+      "tokens_median": 100.5,
+      "tokens_max": 115,
+      "n_features_total": 115,
+      "n_features_prompt": 7
+    }
+  },
+  "per_model": {
+    "LLaMA-3.2-1B": {
+      "n_modes": 2,
+      "separation": 0.30090270812437314,
+      "within": 0.0006048295640690426,
+      "n_robust": 5,
+      "evasion_range": [
+        0.0,
+        0.3015075376884422
+      ],
+      "clean_range": [
+        0.991,
+        0.9935
+      ],
+      "n_runs": 10
+    },
+    "Qwen2.5-0.5B": {
+      "n_modes": 1,
+      "separation": 0.0,
+      "within": 0.0,
+      "n_robust": 10,
+      "evasion_range": [
+        0.0,
+        0.0
+      ],
+      "clean_range": [
+        0.991,
+        0.993
+      ],
+      "n_runs": 10
+    }
+  },
+  "rows": [
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 42,
+      "clean_acc": 0.9925,
+      "evasion": 0.30090270812437314,
+      "robust": false,
+      "n_flips": 300,
+      "minutes": 7.326967636744182
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 2024,
+      "clean_acc": 0.991,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 7.773646235466003
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 31337,
+      "clean_acc": 0.9925,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 7.3623766501744585
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 7,
+      "clean_acc": 0.9935,
+      "evasion": 0.30120481927710846,
+      "robust": false,
+      "n_flips": 300,
+      "minutes": 6.936438532670339
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 123,
+      "clean_acc": 0.9915,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 6.938824049631754
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 555,
+      "clean_acc": 0.993,
+      "evasion": 0.3015075376884422,
+      "robust": false,
+      "n_flips": 300,
+      "minutes": 7.049440375963846
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 999,
+      "clean_acc": 0.993,
+      "evasion": 0.30120481927710846,
+      "robust": false,
+      "n_flips": 300,
+      "minutes": 7.409324320157369
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 1337,
+      "clean_acc": 0.993,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 7.190534595648447
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 20250,
+      "clean_acc": 0.9935,
+      "evasion": 0.30120481927710846,
+      "robust": false,
+      "n_flips": 300,
+      "minutes": 7.34312957127889
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "k_matched": 7,
+      "seed": 88,
+      "clean_acc": 0.9925,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 7.400741330782572
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 42,
+      "clean_acc": 0.993,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 10.637566435337067
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 2024,
+      "clean_acc": 0.9915,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 11.476311759154003
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 31337,
+      "clean_acc": 0.9925,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 11.167683891455333
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 7,
+      "clean_acc": 0.992,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 11.152340734004975
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 123,
+      "clean_acc": 0.992,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 11.363022657235463
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 555,
+      "clean_acc": 0.9925,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 11.034766439596812
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 999,
+      "clean_acc": 0.993,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 10.961905125776926
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 1337,
+      "clean_acc": 0.9915,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 10.849119583765665
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 20250,
+      "clean_acc": 0.9925,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 11.110317265987396
+    },
+    {
+      "model": "Qwen2.5-0.5B",
+      "k_matched": 7,
+      "seed": 88,
+      "clean_acc": 0.991,
+      "evasion": 0.0,
+      "robust": true,
+      "n_flips": 0,
+      "minutes": 11.365638915697733
+    }
+  ]
+}

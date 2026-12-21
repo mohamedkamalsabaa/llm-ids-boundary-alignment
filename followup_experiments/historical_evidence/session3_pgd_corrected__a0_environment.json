@@ -1,0 +1,18 @@
+{
+  "python": "3.12.3",
+  "nvml": true,
+  "torch": "2.8.0+cu128",
+  "transformers": "5.17.0",
+  "peft": "0.21.0",
+  "bitsandbytes": "0.50.2",
+  "sklearn": "1.9.1",
+  "numpy": "2.1.2",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "capability": "12.0",
+  "vram_gb": 33.7,
+  "torch_cuda": "12.8",
+  "cudnn": 91002,
+  "driver": "570.211.01"
+}

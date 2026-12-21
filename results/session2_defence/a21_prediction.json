@@ -1,0 +1,23 @@
+{
+  "status": "pre-registered, written before any measurement in this cell",
+  "P1": "random-direction perturbation of equal per-entry magnitude yields evasion below one tenth of the surrogate-guided rate",
+  "P2": "under all five surrogate seeds, evasion(vulnerable) exceeds evasion(robust) by at least 0.1",
+  "P3": "the same ordering holds for every surrogate family tested",
+  "falsifiers": {
+    "P1": "random reaches 10% or more of the guided rate (the threshold stated in words; a looser 50% is reported as a landmark but is not the criterion)",
+    "P2": "any seed with gap below the threshold, or reversed",
+    "P3": "any family with gap below the threshold, or reversed"
+  },
+  "status_P3": "exploratory in scope: a different family changes the attack too",
+  "model": "LLaMA-3.2-1B",
+  "eps": 0.01,
+  "seed_robust": 88,
+  "seed_vulnerable": 7,
+  "surrogate_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ]
+}

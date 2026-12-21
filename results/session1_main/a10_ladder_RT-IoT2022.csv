@@ -1,0 +1,6 @@
+classifier,acc,f1
+majority class,0.5,0.0
+decision stump (depth 1),0.9815,0.9815461346633416
+decision tree (depth 3),0.987,0.9870775347912525
+logistic regression,0.9865,0.9865470852017937
+random forest (100),0.995,0.995

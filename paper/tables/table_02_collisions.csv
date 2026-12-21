@@ -1,0 +1,13 @@
+dataset,tokenizer,configuration,unique_inputs,merge_rows_pct,new_train_overlap_rows
+N-BaIoT,LLaMA,reference,1693,15.55,13
+N-BaIoT,Qwen,reference,1626,19.7,114
+N-BaIoT,LLaMA,alternate_order,1695,15.35,8
+N-BaIoT,Qwen,alternate_order,1673,17.2,60
+CICIoT2023,LLaMA,reference,1991,0.6,21
+CICIoT2023,Qwen,reference,1991,0.6,21
+CICIoT2023,LLaMA,alternate_order,1538,24.5,496
+CICIoT2023,Qwen,alternate_order,1219,41.25,860
+RT-IoT2022,LLaMA,reference,1993,0,1
+RT-IoT2022,Qwen,reference,1993,0,1
+RT-IoT2022,LLaMA,alternate_order,77,97.55,1947
+RT-IoT2022,Qwen,alternate_order,77,97.55,1947

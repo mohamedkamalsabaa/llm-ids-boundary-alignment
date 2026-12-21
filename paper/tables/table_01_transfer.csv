@@ -1,0 +1,15 @@
+attack,kind,surrogate_asr,target_asr,evaded,other_asr
+rf_seed11,guided,0.300601202405,0.300601202405,300,0
+rf_seed22,guided,0.300601202405,0.300601202405,300,0
+rf_seed33,guided,0.300601202405,0.300601202405,300,0
+rf_seed44,guided,0.300601202405,0.300601202405,300,0
+rf_seed55,guided,0.300601202405,0.300601202405,300,0
+ExtraTrees,guided,0.300601202405,0.300601202405,300,0
+HistGB,guided,0.300601202405,0.300601202405,300,0
+MLP,guided,0.317635270541,0.300601202405,300,0
+random_dense_0,random_dense,,0.14629258517,146,0
+random_support_0,random_support,,0.142284569138,142,0
+random_dense_1,random_dense,,0.144288577154,144,0
+random_support_1,random_support,,0.14629258517,146,0
+random_dense_2,random_dense,,0.149298597194,149,0
+random_support_2,random_support,,0.156312625251,156,0

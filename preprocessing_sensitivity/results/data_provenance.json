@@ -1,0 +1,133 @@
+{
+  "N-BaIoT": {
+    "status": "verified original split",
+    "archive_sha256": "785f3893ea271ecc6703a39b966f663399f4bbf4c297057d0aec420cbdc93fea",
+    "original_fingerprints": {
+      "X_train": "699c5d00e266c70006b3a41945dc6b68790d3e9b04326684937d4edadd18a070",
+      "X_test": "a5f2745684f504722e556f5450eced2bda6e0f5c98b429b37847d941ea8d9b6e",
+      "y_test": "d99777cae527bd90ab0184b45d1d9cd7694da8f7d8c2e97e92618d4a13fc252a"
+    },
+    "cluster_index_sha256": "a85aff6b8081829dac01f6b23ba7a398fee141f65ed3d3b7354867b50cf4a907"
+  },
+  "CICIoT2023": {
+    "status": "independent new sample; not verified against original training split",
+    "files": [
+      {
+        "file": "/kaggle/input/datasets/himadri07/ciciot2023/CICIOT23/test/test.csv",
+        "rows": 1176851,
+        "sha256": "15aeb1f47a7bd3e3fc394d18d7b196b3640329abaae65d5220df4def6119bfc6"
+      },
+      {
+        "file": "/kaggle/input/datasets/himadri07/ciciot2023/CICIOT23/train/train.csv",
+        "rows": 5491971,
+        "sha256": "ede08dc57e57369fcf35a2b1ea81b81bad0a9a2ad91bc08eceb646bd89117b04"
+      },
+      {
+        "file": "/kaggle/input/datasets/himadri07/ciciot2023/CICIOT23/validation/validation.csv",
+        "rows": 1176851,
+        "sha256": "b13775e87ef64c8dd66c910d4585323f99b1209f2508c75a0a0a8d584caf20d8"
+      }
+    ],
+    "benign_labels": [
+      "BenignTraffic"
+    ],
+    "observed_labels": [
+      "Backdoor_Malware",
+      "BenignTraffic",
+      "BrowserHijacking",
+      "CommandInjection",
+      "DDoS-ACK_Fragmentation",
+      "DDoS-HTTP_Flood",
+      "DDoS-ICMP_Flood",
+      "DDoS-ICMP_Fragmentation",
+      "DDoS-PSHACK_Flood",
+      "DDoS-RSTFINFlood",
+      "DDoS-SYN_Flood",
+      "DDoS-SlowLoris",
+      "DDoS-SynonymousIP_Flood",
+      "DDoS-TCP_Flood",
+      "DDoS-UDP_Flood",
+      "DDoS-UDP_Fragmentation",
+      "DNS_Spoofing",
+      "DictionaryBruteForce",
+      "DoS-HTTP_Flood",
+      "DoS-SYN_Flood",
+      "DoS-TCP_Flood",
+      "DoS-UDP_Flood",
+      "MITM-ArpSpoofing",
+      "Mirai-greeth_flood",
+      "Mirai-greip_flood",
+      "Mirai-udpplain",
+      "Recon-HostDiscovery",
+      "Recon-OSScan",
+      "Recon-PingSweep",
+      "Recon-PortScan",
+      "SqlInjection",
+      "Uploading_Attack",
+      "VulnerabilityScan",
+      "XSS"
+    ],
+    "removed_columns": [],
+    "label_normalization": {
+      "benigntraffic": "benigntraffic",
+      "benign": "benigntraffic"
+    },
+    "observed_benign_categories": [
+      "benigntraffic"
+    ],
+    "nonfinite_feature_policy": "float32; NaN to 0; +/-inf to +/-1e6",
+    "sampling_seed": 42,
+    "split_seed": 42,
+    "X_sha256": "12eecbc83bc53eb806cfdb24a3d31c0a4576628528ca84f632229b9c29f00595"
+  },
+  "RT-IoT2022": {
+    "status": "independent new sample; not verified against original training split",
+    "files": [
+      {
+        "file": "/kaggle/input/datasets/supplejade/rt-iot2022real-time-internet-of-things/RT_IOT2022.csv",
+        "rows": 123117,
+        "sha256": "4bddd1dab531554dd7cf68f5940046a209a92a8d18d6b66f742636aee2cb16a5"
+      }
+    ],
+    "benign_labels": [
+      "MQTT_Publish",
+      "Thing_Speak",
+      "Wipro_bulb"
+    ],
+    "observed_labels": [
+      "ARP_poisioning",
+      "DDOS_Slowloris",
+      "DOS_SYN_Hping",
+      "MQTT_Publish",
+      "Metasploit_Brute_Force_SSH",
+      "NMAP_FIN_SCAN",
+      "NMAP_OS_DETECTION",
+      "NMAP_TCP_scan",
+      "NMAP_UDP_SCAN",
+      "NMAP_XMAS_TREE_SCAN",
+      "Thing_Speak",
+      "Wipro_bulb"
+    ],
+    "removed_columns": [
+      "no",
+      "proto",
+      "service"
+    ],
+    "label_normalization": {
+      "mqttpublish": "mqttpublish",
+      "mqtt": "mqttpublish",
+      "thingspeak": "thingspeak",
+      "wiprobulb": "wiprobulb",
+      "wiprobulbdataset": "wiprobulb"
+    },
+    "observed_benign_categories": [
+      "mqttpublish",
+      "thingspeak",
+      "wiprobulb"
+    ],
+    "nonfinite_feature_policy": "float32; NaN to 0; +/-inf to +/-1e6",
+    "sampling_seed": 42,
+    "split_seed": 42,
+    "X_sha256": "9e15844811411a05d7d73b3e5e4f8a9ff5a4f97bcb2533dbdaedc91fcfa28928"
+  }
+}

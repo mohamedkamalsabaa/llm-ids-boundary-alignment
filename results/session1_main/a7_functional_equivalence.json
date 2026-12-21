@@ -1,0 +1,56 @@
+{
+  "windows": {
+    "Qwen2.5-0.5B": 7,
+    "Qwen2.5-1.5B": 7,
+    "LLaMA-3.2-1B": 10
+  },
+  "eps": 0.01,
+  "scale_mode": "prop",
+  "rows": [
+    {
+      "model": "Qwen2.5-0.5B",
+      "window": 7,
+      "surrogate_acc": 0.996,
+      "model_acc": 0.9935,
+      "agreement_clean": 0.9965,
+      "kappa_clean": 0.993,
+      "agreement_adv": 0.998,
+      "kappa_adv": 0.9955956401241589,
+      "flips_surrogate": 303,
+      "flips_model": 306,
+      "flips_shared": 303,
+      "jaccard_flips": 0.9901960784313726,
+      "frac_of_surrogate_flips": 1.0
+    },
+    {
+      "model": "Qwen2.5-1.5B",
+      "window": 7,
+      "surrogate_acc": 0.996,
+      "model_acc": 0.994,
+      "agreement_clean": 0.996,
+      "kappa_clean": 0.992,
+      "agreement_adv": 0.9975,
+      "kappa_adv": 0.99450005499945,
+      "flips_surrogate": 303,
+      "flips_model": 306,
+      "flips_shared": 303,
+      "jaccard_flips": 0.9901960784313726,
+      "frac_of_surrogate_flips": 1.0
+    },
+    {
+      "model": "LLaMA-3.2-1B",
+      "window": 10,
+      "surrogate_acc": 0.999,
+      "model_acc": 0.999,
+      "agreement_clean": 1.0,
+      "kappa_clean": 1.0,
+      "agreement_adv": 1.0,
+      "kappa_adv": 1.0,
+      "flips_surrogate": 300,
+      "flips_model": 300,
+      "flips_shared": 300,
+      "jaccard_flips": 1.0,
+      "frac_of_surrogate_flips": 1.0
+    }
+  ]
+}

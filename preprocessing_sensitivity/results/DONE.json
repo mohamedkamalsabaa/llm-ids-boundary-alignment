@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "datasets": [
+    "N-BaIoT",
+    "CICIoT2023",
+    "RT-IoT2022"
+  ],
+  "configurations_per_dataset": 14,
+  "ledger_rows": 228,
+  "elapsed_seconds": 307.8458366394043,
+  "limitations": [
+    "Original N-BaIoT split is verified; optional datasets are independent new samples.",
+    "Full numerical reference is the stored float32 array, not raw source-file precision.",
+    "Collision excess is not the same as the share of rows in duplicate groups.",
+    "Collision audit does not test robustness or actual packet realizability.",
+    "Scope excluding known 300 removes only these test rows, retaining training and validation."
+  ]
+}

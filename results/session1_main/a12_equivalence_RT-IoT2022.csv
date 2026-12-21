@@ -1,0 +1,4 @@
+dataset,model,window,surrogate_acc,model_acc,agreement_clean,kappa_clean,agreement_adv,flips_surrogate,flips_model,flips_shared,jaccard_flips
+RT-IoT2022,Qwen2.5-0.5B,8,0.9895,0.9755,0.983,0.9660007139850063,0.96,10,50,3,0.05263157894736842
+RT-IoT2022,Qwen2.5-1.5B,8,0.9895,0.9745,0.981,0.961999885999658,0.9525,10,69,5,0.06756756756756757
+RT-IoT2022,LLaMA-3.2-1B,11,0.9885,0.9855,0.991,0.982000197997822,0.957,15,65,0,0.0

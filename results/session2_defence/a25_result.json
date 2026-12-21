@@ -1,0 +1,90 @@
+{
+  "prediction": {
+    "status": "pre-registered, written before any measurement in this cell",
+    "H_stable": "the zero-evasion adapter stays below the robust threshold under window-matched attacks from every surrogate",
+    "H_attack": "the other adapter's evasion varies less across forest seeds inside the window than it did in the full space",
+    "falsifier_H_stable": "any surrogate drives it above 0.02",
+    "falsifier_H_attack": "the window-matched spread is not smaller than A21's",
+    "held_fixed": [
+      "adapters",
+      "epsilon",
+      "probe step",
+      "budget definition"
+    ],
+    "changed": "surrogate fitted and attack confined to the visible window",
+    "window": 10,
+    "eps": 0.01,
+    "surrogate_seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ]
+  },
+  "verdict": "the asymmetry survives inside the observation space, and surrogate dependence is an artefact of attacking where the model cannot see",
+  "H_stable": true,
+  "H_attack": true,
+  "window": 10,
+  "robust_max": 0.0,
+  "spread_window_matched": 0.0,
+  "spread_full_space": 0.3006012024048096,
+  "rows": [
+    {
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed11",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "evasion_vulnerable": 0.30060120240480964
+    },
+    {
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed22",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "evasion_vulnerable": 0.30060120240480964
+    },
+    {
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed33",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "evasion_vulnerable": 0.30060120240480964
+    },
+    {
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed44",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "evasion_vulnerable": 0.30060120240480964
+    },
+    {
+      "kind": "surrogate_seed",
+      "surrogate": "rf_seed55",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "evasion_vulnerable": 0.30060120240480964
+    },
+    {
+      "kind": "surrogate_family",
+      "surrogate": "ExtraTrees",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "evasion_vulnerable": 0.30060120240480964
+    },
+    {
+      "kind": "surrogate_family",
+      "surrogate": "HistGB",
+      "surrogate_evasion": 0.30060120240480964,
+      "evasion_robust": 0.0,
+      "evasion_vulnerable": 0.30060120240480964
+    },
+    {
+      "kind": "surrogate_family",
+      "surrogate": "MLP",
+      "surrogate_evasion": 0.31763527054108215,
+      "evasion_robust": 0.0,
+      "evasion_vulnerable": 0.30060120240480964
+    }
+  ]
+}

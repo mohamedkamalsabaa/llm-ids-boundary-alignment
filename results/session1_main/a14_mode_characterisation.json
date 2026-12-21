@@ -1,0 +1,42 @@
+{
+  "model": "LLaMA-3.2-1B",
+  "seeds": {
+    "robust": 88,
+    "vulnerable": 7
+  },
+  "window": 7,
+  "rows": [
+    {
+      "mode": "robust",
+      "seed": 88,
+      "clean_acc": 0.9985,
+      "evasion": 0.0,
+      "agreement_rf_clean": 0.9965,
+      "kappa_rf_clean": 0.993,
+      "agreement_rf_adv": 0.997,
+      "jaccard_with_rf": 0.0,
+      "model_flips": 1,
+      "margin_mean": 18.494367599487305,
+      "margin_median": 17.796875,
+      "minutes": 7.0069182276725765
+    },
+    {
+      "mode": "vulnerable",
+      "seed": 7,
+      "clean_acc": 0.999,
+      "evasion": 0.30060120240480964,
+      "agreement_rf_clean": 0.997,
+      "kappa_rf_clean": 0.994,
+      "agreement_rf_adv": 0.847,
+      "jaccard_with_rf": 0.0,
+      "model_flips": 300,
+      "margin_mean": 17.813812255859375,
+      "margin_median": 16.59375,
+      "minutes": 7.086124483744303
+    }
+  ],
+  "agreement_between_modes": 0.9995,
+  "kappa_between_modes": 0.998999997999996,
+  "account": "shared boundary, different local geometry",
+  "status": "exploratory"
+}

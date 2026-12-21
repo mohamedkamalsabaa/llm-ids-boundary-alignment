@@ -1,0 +1,16 @@
+{
+  "status": "pre-registered before third corpus",
+  "easy": {
+    "dataset": "N-BaIoT",
+    "ceiling": 0.9965,
+    "within": 0.0004999999999999449
+  },
+  "hard": {
+    "dataset": "CICIoT2023",
+    "ceiling": 0.9015,
+    "within": 0.01874999999999999
+  },
+  "ratio": 37.50000000000411,
+  "prediction": "intermediate ceiling gives intermediate within-family disagreement and intermediate normalised LLM distance, ordered by ceiling",
+  "falsifier": "either quantity outside the bracketing interval, or ordering not reproduced"
+}

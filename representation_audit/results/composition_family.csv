@@ -1,0 +1,4 @@
+family,test_count,vulnerable_count,vulnerable_fraction
+benign,1000,0,0.0
+gafgyt,473,300,0.6342494714587738
+mirai,527,0,0.0

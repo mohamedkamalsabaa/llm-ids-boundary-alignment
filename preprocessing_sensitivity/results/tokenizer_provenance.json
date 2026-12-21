@@ -1,0 +1,74 @@
+{
+  "LLaMA": {
+    "files": [
+      {
+        "file": "tokenizer.json",
+        "sha256": "bbc1904d35169c542dffbe1f7589a5994ec7426d9e5b609d07bab876f32e97ab",
+        "archived_url": "https://www.kaggle.com/api/v1/models/metaresearch/llama-3.2/transformers/1b-instruct/1/download/tokenizer.json",
+        "source_directory": "/kaggle/input/models/metaresearch/llama-3.2/transformers/1b-instruct/1"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "sha256": "24e8a6dc2547164b7002e3125f10b415105644fcf02bf9ad8b674c87b1eaaed6",
+        "archived_url": "https://www.kaggle.com/api/v1/models/metaresearch/llama-3.2/transformers/1b-instruct/1/download/tokenizer_config.json",
+        "source_directory": "/kaggle/input/models/metaresearch/llama-3.2/transformers/1b-instruct/1"
+      },
+      {
+        "file": "special_tokens_map.json",
+        "sha256": "b7455f0e8f00539108837bfa586c4fbf424e31f8717819a6798be74bef813d05",
+        "archived_url": "https://www.kaggle.com/api/v1/models/metaresearch/llama-3.2/transformers/1b-instruct/1/download/special_tokens_map.json",
+        "source_directory": "/kaggle/input/models/metaresearch/llama-3.2/transformers/1b-instruct/1"
+      },
+      {
+        "file": "config.json",
+        "sha256": "2febf68cea25bf4611be02b7536f2488a5ba523bb1134986e3610152abe74fdb",
+        "archived_url": "https://www.kaggle.com/api/v1/models/metaresearch/llama-3.2/transformers/1b-instruct/1/download/config.json",
+        "source_directory": "/kaggle/input/models/metaresearch/llama-3.2/transformers/1b-instruct/1"
+      }
+    ],
+    "padding_side": "right",
+    "truncation_side": "right",
+    "pad_token_id": 128009,
+    "bos_token_id": 128000,
+    "eos_token_id": 128009
+  },
+  "Qwen": {
+    "files": [
+      {
+        "file": "tokenizer.json",
+        "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "archived_url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/tokenizer.json",
+        "source_directory": "/kaggle/input/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "archived_url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/tokenizer_config.json",
+        "source_directory": "/kaggle/input/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1"
+      },
+      {
+        "file": "vocab.json",
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "archived_url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/vocab.json",
+        "source_directory": "/kaggle/input/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1"
+      },
+      {
+        "file": "merges.txt",
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "archived_url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/merges.txt",
+        "source_directory": "/kaggle/input/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1"
+      },
+      {
+        "file": "config.json",
+        "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "archived_url": "https://www.kaggle.com/api/v1/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1/download/config.json",
+        "source_directory": "/kaggle/input/models/qwen-lm/qwen2.5/transformers/0.5b-instruct/1"
+      }
+    ],
+    "padding_side": "right",
+    "truncation_side": "right",
+    "pad_token_id": 151643,
+    "bos_token_id": null,
+    "eos_token_id": 151645
+  }
+}

@@ -1,0 +1,12 @@
+subtype,test_count,vulnerable_count,vulnerable_fraction
+benign,1000,0,0.0
+gafgyt.combo,91,0,0.0
+gafgyt.junk,40,0,0.0
+gafgyt.scan,40,0,0.0
+gafgyt.tcp,144,143,0.9930555555555556
+gafgyt.udp,158,157,0.9936708860759493
+mirai.ack,84,0,0.0
+mirai.scan,88,0,0.0
+mirai.syn,101,0,0.0
+mirai.udp,186,0,0.0
+mirai.udpplain,68,0,0.0

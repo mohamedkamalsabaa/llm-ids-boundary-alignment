@@ -1,0 +1,87 @@
+{
+  "n_visible_min": 7,
+  "n_visible_max": 11,
+  "n_ambiguous": 4,
+  "n_features_total": 115,
+  "n_features_prompt": 40,
+  "rel_delta": 1e-05,
+  "vis_surrogate_used": true,
+  "rel_delta_visible": 1e-05,
+  "budget_mode": "per-sample proportional (eps x max(|x|, median))",
+  "scale_mode": "prop",
+  "n_constant_features": 0,
+  "grad_density_all": 0.07379130434782609,
+  "grad_density_visible_used": 0.19542857142857142,
+  "grad_density_visible_full_surrogate": 0.0215,
+  "grad_density_hidden": 0.07582211538461539,
+  "epsilons": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "pgd_steps": 20,
+  "pgd_seeds": [
+    0,
+    1,
+    2
+  ],
+  "threat_model": "targeted evasion (all samples driven toward benign)",
+  "per_model": {
+    "Qwen2.5-0.5B": {
+      "n_probe": 64,
+      "visible_min": 7,
+      "visible_median": 9.0,
+      "visible_max": 9,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    },
+    "Qwen2.5-1.5B": {
+      "n_probe": 64,
+      "visible_min": 7,
+      "visible_median": 9.0,
+      "visible_max": 9,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    },
+    "LLaMA-3.2-1B": {
+      "n_probe": 64,
+      "visible_min": 10,
+      "visible_median": 11.0,
+      "visible_max": 11,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 115,
+      "n_features_prompt": 40
+    }
+  },
+  "verdicts": {
+    "Qwen2.5-0.5B": {
+      "worst_all": -0.15000000000000002,
+      "worst_vis": -0.14700000000000002,
+      "worst_hid": 0.0,
+      "evasion_asr_vis": 0.30251256281407035,
+      "evasion_asr_hid": 0.0,
+      "verdict": "H2: visibility artefact"
+    },
+    "Qwen2.5-1.5B": {
+      "worst_all": -0.15000000000000002,
+      "worst_vis": -0.14800000000000002,
+      "worst_hid": 0.0,
+      "evasion_asr_vis": 0.30190571715145437,
+      "evasion_asr_hid": 0.0,
+      "verdict": "H2: visibility artefact"
+    },
+    "LLaMA-3.2-1B": {
+      "worst_all": -0.15000000000000002,
+      "worst_vis": -0.15000000000000002,
+      "worst_hid": 0.0,
+      "evasion_asr_vis": 0.30060120240480964,
+      "evasion_asr_hid": 0.0,
+      "verdict": "H2: visibility artefact"
+    }
+  }
+}

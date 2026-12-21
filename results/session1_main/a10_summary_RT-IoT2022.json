@@ -1,0 +1,65 @@
+{
+  "corpus": "RT-IoT2022",
+  "benign_labels": [
+    "MQTT_Publish",
+    "Thing_Speak",
+    "Wipro_bulb"
+  ],
+  "removed_identifier_columns": [
+    "no"
+  ],
+  "single_feature_separators": [
+    {
+      "feature": "fwd_iat.min",
+      "acc": 0.98695
+    },
+    {
+      "feature": "flow_iat.min",
+      "acc": 0.99095
+    }
+  ],
+  "n_features": 81,
+  "n_test": 2000,
+  "ceiling_full": 0.995,
+  "within_disagreement": 0.0004999999999999449,
+  "across_disagreement": 0.0037499999999999756,
+  "qualified_families": [
+    "RandomForest",
+    "ExtraTrees",
+    "HistGB",
+    "MLP",
+    "kNN(k=5)"
+  ],
+  "dropped_categorical": [
+    "proto",
+    "service"
+  ],
+  "ladder": [
+    {
+      "classifier": "majority class",
+      "acc": 0.5,
+      "f1": 0.0
+    },
+    {
+      "classifier": "decision stump (depth 1)",
+      "acc": 0.9815,
+      "f1": 0.9815461346633416
+    },
+    {
+      "classifier": "decision tree (depth 3)",
+      "acc": 0.987,
+      "f1": 0.9870775347912525
+    },
+    {
+      "classifier": "logistic regression",
+      "acc": 0.9865,
+      "f1": 0.9865470852017937
+    },
+    {
+      "classifier": "random forest (100)",
+      "acc": 0.995,
+      "f1": 0.995
+    }
+  ],
+  "verdict_classical_half": "confirmed (classical half)"
+}

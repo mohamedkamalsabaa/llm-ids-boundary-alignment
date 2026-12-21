@@ -1,0 +1,66 @@
+{
+  "release": "followup-corrected-2026-12-06",
+  "historical_evidence_checks": 113,
+  "followup_metric_and_integrity_checks": 48973,
+  "followup_hash_comparisons": 396,
+  "followup_attack_evaluations": 616,
+  "new_training_runs": 42,
+  "historical_adapter_evaluations": 2,
+  "recomputed_csv_matches": 7,
+  "original_v3_manifest_entries": 47,
+  "original_v3_manifest_files_included": 45,
+  "omitted_historical_weight_binaries": 2,
+  "historical_source_fingerprints_matched": 13,
+  "cpu_mock_tests": {
+    "total": 25,
+    "failures": 0,
+    "errors": 0
+  },
+  "replay_manifest_test": {
+    "exact": true,
+    "without_historical_weights": true
+  },
+  "exploratory_weight_screen": {
+    "features": 73,
+    "exact_familywise_p": 0.65,
+    "raw_weights_reloaded": false
+  },
+  "test_environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  },
+  "limitations": [
+    "No new GPU training or inference in release verification.",
+    "Raw trained-adapter binaries excluded. The optional full-archive tensor-statistics checker has not been verified on all 42 weight files here.",
+    "Historical evidence limitations remain in provenance/HISTORICAL_RESULTS_INDEX.md.",
+    "Historical and follow-up evaluations are dependent and not independent statistical samples.",
+    "Bibliographic and journal-submission review not part of this code release."
+  ],
+  "python_sources_syntax_checked": 65,
+  "correction_verification": {
+    "historical_checks": 113,
+    "followup_checks": 48973,
+    "recorded_weight_hash_matches": 42,
+    "vis_hid_pairs": 36,
+    "vis_hid_mean_differences": [
+      -0.0573333333333333,
+      0.11538815068721922
+    ],
+    "regenerated_csv_matches": 7,
+    "exact_familywise_p": 0.65,
+    "full_corpus_rf_replay_performed": false,
+    "raw_full_weight_archive_reloaded": false,
+    "paper_pages": 8,
+    "reference_title_source_matches": 35,
+    "reference_full_text_audit": false
+  },
+  "preprocessing_sensitivity": {
+    "result_hashes": 14,
+    "ledger_rows": 228,
+    "metric_comparisons": 5016,
+    "verification": "passed on archived memberships; not fresh tokenizer inference"
+  }
+}

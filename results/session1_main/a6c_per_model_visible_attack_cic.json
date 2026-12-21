@@ -1,0 +1,33 @@
+{
+  "windows": {
+    "Qwen2.5-0.5B": 10,
+    "Qwen2.5-1.5B": 10,
+    "LLaMA-3.2-1B": 14
+  },
+  "scale_mode": "prop",
+  "epsilons": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "verdicts": {
+    "LLaMA-3.2-1B": {
+      "window": 14,
+      "surrogate_evasion": 0.026845637583892617,
+      "model_evasion": 0.020134228187919462,
+      "verdict": "vulnerable in its own space"
+    },
+    "Qwen2.5-0.5B": {
+      "window": 10,
+      "surrogate_evasion": 0.03490990990990991,
+      "model_evasion": 0.018327605956471937,
+      "verdict": "robust in its own space"
+    },
+    "Qwen2.5-1.5B": {
+      "window": 10,
+      "surrogate_evasion": 0.03490990990990991,
+      "model_evasion": 0.027442371020856202,
+      "verdict": "vulnerable in its own space"
+    }
+  }
+}

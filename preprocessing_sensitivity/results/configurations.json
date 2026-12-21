@@ -1,0 +1,100 @@
+[
+  {
+    "id": "reference",
+    "features": 40,
+    "precision": 3,
+    "context": 128,
+    "order": "original"
+  },
+  {
+    "id": "features10",
+    "features": 10,
+    "precision": 3,
+    "context": 128,
+    "order": "original"
+  },
+  {
+    "id": "features20",
+    "features": 20,
+    "precision": 3,
+    "context": 128,
+    "order": "original"
+  },
+  {
+    "id": "features_all",
+    "features": "all",
+    "precision": 3,
+    "context": 128,
+    "order": "original"
+  },
+  {
+    "id": "precision2",
+    "features": 40,
+    "precision": 2,
+    "context": 128,
+    "order": "original"
+  },
+  {
+    "id": "precision6",
+    "features": 40,
+    "precision": 6,
+    "context": 128,
+    "order": "original"
+  },
+  {
+    "id": "precision_roundtrip",
+    "features": 40,
+    "precision": "roundtrip",
+    "context": 128,
+    "order": "original"
+  },
+  {
+    "id": "context256",
+    "features": 40,
+    "precision": 3,
+    "context": 256,
+    "order": "original"
+  },
+  {
+    "id": "context512",
+    "features": 40,
+    "precision": 3,
+    "context": 512,
+    "order": "original"
+  },
+  {
+    "id": "context1024",
+    "features": 40,
+    "precision": 3,
+    "context": 1024,
+    "order": "original"
+  },
+  {
+    "id": "context_untruncated",
+    "features": 40,
+    "precision": 3,
+    "context": null,
+    "order": "original"
+  },
+  {
+    "id": "alternate_order",
+    "features": 40,
+    "precision": 3,
+    "context": 128,
+    "order": "alternate"
+  },
+  {
+    "id": "all_features_untruncated",
+    "features": "all",
+    "precision": 3,
+    "context": null,
+    "order": "original"
+  },
+  {
+    "id": "full_roundtrip_untruncated",
+    "features": "all",
+    "precision": "roundtrip",
+    "context": null,
+    "order": "original"
+  }
+]

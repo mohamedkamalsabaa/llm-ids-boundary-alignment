@@ -1,0 +1,66 @@
+{
+  "visible_window": 8,
+  "per_model_visibility": {
+    "Qwen2.5-0.5B": {
+      "n_probe": 64,
+      "visible_min": 8,
+      "visible_median": 9.0,
+      "visible_max": 9,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 81,
+      "n_features_prompt": 40
+    },
+    "Qwen2.5-1.5B": {
+      "n_probe": 64,
+      "visible_min": 8,
+      "visible_median": 9.0,
+      "visible_max": 9,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 81,
+      "n_features_prompt": 40
+    },
+    "LLaMA-3.2-1B": {
+      "n_probe": 64,
+      "visible_min": 11,
+      "visible_median": 12.0,
+      "visible_max": 12,
+      "tokens_median": 128.0,
+      "tokens_max": 128,
+      "n_features_total": 81,
+      "n_features_prompt": 40
+    }
+  },
+  "full_space": {
+    "ceiling": 0.995,
+    "within": 0.0004999999999999449,
+    "across": 0.0037499999999999756,
+    "stump": 0.9815,
+    "depth3": 0.987,
+    "n_qualified": 5
+  },
+  "visible_space": {
+    "ceiling": 0.9905,
+    "within": 0.0020000000000000018,
+    "across": 0.00824999999999998,
+    "stump": 0.97,
+    "depth3": 0.974,
+    "n_qualified": 5
+  },
+  "variants": [
+    {
+      "variant": "all attacks",
+      "excluded": [],
+      "n_per_class": 3000,
+      "ceiling_full": 0.9946666666666667,
+      "within_full": 0.0006666666666667043,
+      "ceiling_window": 0.988,
+      "stump_window": 0.97,
+      "depth3_window": 0.9813333333333333,
+      "within_window": 0.0010000000000000009,
+      "across_window": 0.009666666666666657
+    }
+  ],
+  "note": "A10's verdict compared full-space spread against a window-restricted prediction and is withdrawn"
+}

@@ -1,0 +1,11 @@
+Recorded versions from the historical A0 environment and representation audit (not a tested installation lock):
+Python 3.12.3
+PyTorch 2.8.0+cu128
+Transformers 5.17.0
+PEFT 0.21.0
+bitsandbytes 0.50.2
+scikit-learn 1.9.1
+NumPy 2.1.2
+pandas 3.0.6
+tokenizers 0.23.3 (representation audit runtime)
+Install only in a compatible environment; accelerator packages depend on GPU and CUDA driver. This package deliberately does not auto-install or download anything.

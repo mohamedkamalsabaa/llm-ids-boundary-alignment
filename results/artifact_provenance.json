@@ -1,0 +1,330 @@
+{
+  "restored_records": [
+    {
+      "archive": "working (3).zip",
+      "member": "working/a10b_summary.json",
+      "path": "results/session1_main/a10b_summary.json",
+      "sha256": "c908a187c7346fa26b96076a8fd816e03fc25a43fb9df1a411ea64991d524121"
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a10b_variants.csv",
+      "path": "results/session1_main/a10b_variants.csv",
+      "sha256": "3d8a461f9cfff9b538c4eba5c062d4036de86b1062326aa2ddc5944158f4e8f5"
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a9b_prediction.json",
+      "path": "results/session1_main/a9b_prediction.json",
+      "sha256": "43d62f99afe6f31f58a974c3300288a43047e92e644d6c4c23e9a367fc2e4a99"
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a9b_multiplicity_pairs.csv",
+      "path": "results/session1_main/a9b_multiplicity_pairs.csv",
+      "sha256": "a58dc4414793c202b202d6365e28bca5035914f4cbc3b2ef72821bfe79ddb629"
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a9b_multiplicity_summary.csv",
+      "path": "results/session1_main/a9b_multiplicity_summary.csv",
+      "sha256": "269fb7710de1bf442bf703dce4a3ad9a859a769d2dc96d7199ecf579ca970e9d"
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a9b_normalised_distance.csv",
+      "path": "results/session1_main/a9b_normalised_distance.csv",
+      "sha256": "ec7cda5ca02103c469b084a31a97998a6b0f2b4058cbabdc9d4e6f24ab2b4397"
+    },
+    {
+      "archive": "working (4).zip",
+      "member": "working/a20_prediction.json",
+      "path": "results/session_width_control/a20_prediction.json",
+      "sha256": "82d5647625505d05233e03250fd137e7309763879c319dcbd7174f612eb542c7"
+    },
+    {
+      "archive": "working (4).zip",
+      "member": "working/a20_window_matched.csv",
+      "path": "results/session_width_control/a20_window_matched.csv",
+      "sha256": "a030d4474ab5f84638e2cbd936ec63f2527e9563b16f83661e98d4bfba2f9799"
+    },
+    {
+      "archive": "working (4).zip",
+      "member": "working/a20_result.json",
+      "path": "results/session_width_control/a20_result.json",
+      "sha256": "d875241d0640d324ce23273e5660e16ef24898508892dd26928128b9fc9eec4d"
+    },
+    {
+      "archive": "working (4).zip",
+      "member": "working/a20_partial_hardware_check.csv",
+      "path": "results/session_width_control/a20_partial_hardware_check.csv",
+      "sha256": "562a8a44aee94276626a8c08285487f87c94e816d168c6ff02a25f03ea027c45"
+    },
+    {
+      "archive": "working (4).zip",
+      "member": "working/a0_environment.json",
+      "path": "results/session_width_control/a0_environment.json",
+      "sha256": "749c91ad5f2b91c3d178d368223f5afd792773898d68059c7a67ec6ed926f345"
+    },
+    {
+      "archive": "working (4).zip",
+      "member": "working/preflight_4090.json",
+      "path": "results/session_width_control/preflight_4090.json",
+      "sha256": "7840a2d21da0a7e4603740d9e4d60b4b87fd590cde41f9da28a08b5e4b761f0a"
+    }
+  ],
+  "adapter_files_not_distributed": [
+    {
+      "archive": "working (3).zip",
+      "member": "working/cic_lora_Qwen2-5-0-5B/adapter_model.safetensors",
+      "sha256": "6b3cac716e4c693ba0c2235ee4d5340d3d9ffcd044acfc2c6a6c6e9c89bc378b",
+      "bytes": 8683272
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/cic_lora_Qwen2-5-0-5B/adapter_config.json",
+      "sha256": "13d9a62b099b32b3e2737123e033b8d41c03824ea5b894b37900d56806b337a0",
+      "bytes": 1214
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/cic_lora_Qwen2-5-1-5B/adapter_model.safetensors",
+      "sha256": "ca4519d9e6eeb6ea2794115c3451351829565ce923fc1d03bb9ccd4395a681b2",
+      "bytes": 17474824
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/cic_lora_Qwen2-5-1-5B/adapter_config.json",
+      "sha256": "28b5733ec067ec3b1e9f88108c4f2a3527fdcc83fb6ffdc47c605886156f86f7",
+      "bytes": 1214
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/cic_lora_LLaMA-3-2-1B/adapter_model.safetensors",
+      "sha256": "20c0e053283457010a0e56e5966cd6ccf0d4557bcaccbc202635544682ce3a8f",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/cic_lora_LLaMA-3-2-1B/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/t_lora_Qwen2-5-0-5B/adapter_model.safetensors",
+      "sha256": "54c93de1cd5bd27c36af9a6ec4c72959497b3cf1634bb3539b580dcaafc66a8f",
+      "bytes": 8683272
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/t_lora_Qwen2-5-0-5B/adapter_config.json",
+      "sha256": "13d9a62b099b32b3e2737123e033b8d41c03824ea5b894b37900d56806b337a0",
+      "bytes": 1214
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/t_lora_Qwen2-5-1-5B/adapter_model.safetensors",
+      "sha256": "00b160f1f0d36ec468a4f99b912802a818c54f0adab439afed6daf98c582a8a8",
+      "bytes": 17474824
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/t_lora_Qwen2-5-1-5B/adapter_config.json",
+      "sha256": "28b5733ec067ec3b1e9f88108c4f2a3527fdcc83fb6ffdc47c605886156f86f7",
+      "bytes": 1214
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/t_lora_LLaMA-3-2-1B/adapter_model.safetensors",
+      "sha256": "0866bf53d22124c16b9aadbcb9fe042ec7dcf2a94285878cc5f024584d6edcc4",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/t_lora_LLaMA-3-2-1B/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed42/adapter_model.safetensors",
+      "sha256": "51d21bc2dc9f0c5d4ebe0da24786ff7e29befe1695f652e29ecbdbaa8062f5fb",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed42/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed2024/adapter_model.safetensors",
+      "sha256": "0ecd56e74afec2831454a09bc60c8ad213108715eb52155a9022a7919f4207b9",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed2024/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed31337/adapter_model.safetensors",
+      "sha256": "cb5dcda43c00c6aedc130835ab69a1dd4b33719163dde533026309e226c7f062",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed31337/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed7/adapter_model.safetensors",
+      "sha256": "769078fa56ac4dbaed153b60ed3e6b06f565b01b6a67ec905971af32d1c3f8ac",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed7/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed123/adapter_model.safetensors",
+      "sha256": "053d6b6fcfc4e42318df115941adff07d3bc634e70e92603da2ef9be40999bf8",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed123/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed555/adapter_model.safetensors",
+      "sha256": "77a74abe1dbbb9a1cdaa88eb4ae39b327f329c3a81e836059a6d6ebfe82120cf",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed555/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed999/adapter_model.safetensors",
+      "sha256": "680663affdeb746870246fd70b204601f6c45cb23aa1c30ec56aad672113abe1",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed999/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed1337/adapter_model.safetensors",
+      "sha256": "9b348e0ee902a0ba9c8e86026ed6b5b4a438acabe2b91371588138a2340c233a",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed1337/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed20250/adapter_model.safetensors",
+      "sha256": "605eac6fbfbcde6b1cb29ed5616f3c0124ccb6b8fc6e9ab069186b2a1bb195fd",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed20250/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed88/adapter_model.safetensors",
+      "sha256": "c689e5ae6f140d83b4ee442155803bd8aed9836b679768f439a4db0cddc5a7c6",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (3).zip",
+      "member": "working/a17_adapter_seed88/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (7)(1).zip",
+      "member": "working/a21_adapter_seed88/adapter_model.safetensors",
+      "sha256": "c274357d76b66b9310fed809b998b959c17916e8004194524de34fca498a4a20",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (7)(1).zip",
+      "member": "working/a21_adapter_seed88/adapter_config.json",
+      "sha256": "9a6acd68c0e9d583f8f57f256edd6b01610315db782f2d32ec795e46d9024e89",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (7)(1).zip",
+      "member": "working/a21_adapter_seed7/adapter_model.safetensors",
+      "sha256": "73e3fe26252bc36a8d74473d4051e0f8caa05446e41406cee44c80ff8d3213f4",
+      "bytes": 13664976
+    },
+    {
+      "archive": "working (7)(1).zip",
+      "member": "working/a21_adapter_seed7/adapter_config.json",
+      "sha256": "9a6acd68c0e9d583f8f57f256edd6b01610315db782f2d32ec795e46d9024e89",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (9)(1).zip",
+      "member": "working/study_adapters/lora_Qwen2-5-0-5B/adapter_config.json",
+      "sha256": "13d9a62b099b32b3e2737123e033b8d41c03824ea5b894b37900d56806b337a0",
+      "bytes": 1214
+    },
+    {
+      "archive": "working (9)(1).zip",
+      "member": "working/study_adapters/lora_Qwen2-5-0-5B/adapter_model.safetensors",
+      "sha256": "9ddae893889f29afee82258cdeec33515ce4460aacb57e16b903b52456bdcb04",
+      "bytes": 8683272
+    },
+    {
+      "archive": "working (9)(1).zip",
+      "member": "working/study_adapters/lora_Qwen2-5-1-5B/adapter_config.json",
+      "sha256": "28b5733ec067ec3b1e9f88108c4f2a3527fdcc83fb6ffdc47c605886156f86f7",
+      "bytes": 1214
+    },
+    {
+      "archive": "working (9)(1).zip",
+      "member": "working/study_adapters/lora_Qwen2-5-1-5B/adapter_model.safetensors",
+      "sha256": "4cc9cd995d867794986cb9e4e9ea227bfa0d16266cdae0daf8a4e2fd87e77d35",
+      "bytes": 17474824
+    },
+    {
+      "archive": "working (9)(1).zip",
+      "member": "working/study_adapters/lora_LLaMA-3-2-1B/adapter_config.json",
+      "sha256": "63c904cddd58ca3e8c2217c5cb5cf076388448f0a85738c95e0e4cc3326d022e",
+      "bytes": 1219
+    },
+    {
+      "archive": "working (9)(1).zip",
+      "member": "working/study_adapters/lora_LLaMA-3-2-1B/adapter_model.safetensors",
+      "sha256": "2b1c05042231a5f2ac4ba002f99d6ee68321d90e1419d50c5866464a17b88580",
+      "bytes": 13664976
+    }
+  ]
+}

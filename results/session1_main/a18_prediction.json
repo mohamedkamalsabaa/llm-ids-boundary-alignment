@@ -1,0 +1,40 @@
+{
+  "status": "pre-registered, written before any training in this cell",
+  "H_seed": "outcome is a deterministic function of the seed",
+  "H_run": "outcome varies between runs at a fixed seed",
+  "design": {
+    "arm1": "seed 42 repeated 5x, default backend",
+    "arm2": "seed 42 repeated 5x, deterministic kernels"
+  },
+  "primary_statistic": "number of distinct outcomes within an arm, by evasion rate and by failure-set identity",
+  "falsifier_H_seed": "any arm produces more than one outcome",
+  "motivating_observation": {
+    "sweep_1_robust": [
+      31337,
+      1337,
+      999,
+      555
+    ],
+    "sweep_2_robust": [
+      2024,
+      31337,
+      999,
+      123,
+      1337,
+      88
+    ],
+    "seeds_that_changed_side": [
+      555,
+      88,
+      123,
+      2024
+    ],
+    "evasion_values_both_sweeps": [
+      0.0,
+      0.3006012024048096
+    ]
+  },
+  "model": "LLaMA-3.2-1B",
+  "eps": 0.01,
+  "robust_threshold": 0.02
+}

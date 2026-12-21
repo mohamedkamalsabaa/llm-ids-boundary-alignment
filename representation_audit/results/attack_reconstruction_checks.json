@@ -1,0 +1,311 @@
+{
+  "full_rf42": {
+    "surrogate_clean_accuracy": 0.999,
+    "surrogate_eligible_attack_rows": 998,
+    "surrogate_evasion_successes": 300,
+    "surrogate_evasion": 0.30060120240480964,
+    "surrogate_flip_count": 300,
+    "surrogate_flips_equal_archived_300": true,
+    "adv_sha256": "00ff43126b8a80acde79734e83cbbfb9a8210f7deda6357d15f28262381cc311",
+    "unique_vulnerable_adv_prompt_count": 1,
+    "unique_vulnerable_adv_token_count": 1,
+    "vulnerable_gradient_unique_rows": 1,
+    "first_vulnerable_nonzero_gradient_features": [
+      {
+        "index": 3,
+        "name": "MI_dir_L3_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 7,
+        "name": "MI_dir_L1_mean",
+        "sign": 1.0
+      },
+      {
+        "index": 8,
+        "name": "MI_dir_L1_variance",
+        "sign": 1.0
+      },
+      {
+        "index": 9,
+        "name": "MI_dir_L0.1_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 12,
+        "name": "MI_dir_L0.01_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 23,
+        "name": "H_L1_variance",
+        "sign": 1.0
+      },
+      {
+        "index": 24,
+        "name": "H_L0.1_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 42,
+        "name": "HH_L3_covariance",
+        "sign": -1.0
+      },
+      {
+        "index": 43,
+        "name": "HH_L3_pcc",
+        "sign": -1.0
+      },
+      {
+        "index": 49,
+        "name": "HH_L1_covariance",
+        "sign": -1.0
+      },
+      {
+        "index": 50,
+        "name": "HH_L1_pcc",
+        "sign": -1.0
+      },
+      {
+        "index": 51,
+        "name": "HH_L0.1_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 57,
+        "name": "HH_L0.1_pcc",
+        "sign": -1.0
+      },
+      {
+        "index": 58,
+        "name": "HH_L0.01_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 60,
+        "name": "HH_L0.01_std",
+        "sign": 1.0
+      },
+      {
+        "index": 64,
+        "name": "HH_L0.01_pcc",
+        "sign": 1.0
+      },
+      {
+        "index": 74,
+        "name": "HH_jit_L0.1_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 76,
+        "name": "HH_jit_L0.1_variance",
+        "sign": 1.0
+      },
+      {
+        "index": 77,
+        "name": "HH_jit_L0.01_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 79,
+        "name": "HH_jit_L0.01_variance",
+        "sign": 1.0
+      },
+      {
+        "index": 96,
+        "name": "HpHp_L1_std",
+        "sign": 1.0
+      },
+      {
+        "index": 98,
+        "name": "HpHp_L1_radius",
+        "sign": 1.0
+      },
+      {
+        "index": 101,
+        "name": "HpHp_L0.1_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 103,
+        "name": "HpHp_L0.1_std",
+        "sign": 1.0
+      },
+      {
+        "index": 105,
+        "name": "HpHp_L0.1_radius",
+        "sign": 1.0
+      },
+      {
+        "index": 108,
+        "name": "HpHp_L0.01_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 110,
+        "name": "HpHp_L0.01_std",
+        "sign": 1.0
+      },
+      {
+        "index": 112,
+        "name": "HpHp_L0.01_radius",
+        "sign": 1.0
+      }
+    ],
+    "changed_serialized_features": [
+      {
+        "index": 3,
+        "name": "MI_dir_L3_weight",
+        "clean": 1.0,
+        "attacked": 1.0201811790466309
+      },
+      {
+        "index": 7,
+        "name": "MI_dir_L1_mean",
+        "clean": 60.0,
+        "attacked": 60.74114990234375
+      },
+      {
+        "index": 8,
+        "name": "MI_dir_L1_variance",
+        "clean": 0.0,
+        "attacked": 0.36953046917915344
+      },
+      {
+        "index": 9,
+        "name": "MI_dir_L0.1_weight",
+        "clean": 1.0,
+        "attacked": 1.1009337902069092
+      },
+      {
+        "index": 12,
+        "name": "MI_dir_L0.01_weight",
+        "clean": 1.0,
+        "attacked": 1.9907324314117432
+      },
+      {
+        "index": 23,
+        "name": "H_L1_variance",
+        "clean": 0.0,
+        "attacked": 0.36953046917915344
+      },
+      {
+        "index": 24,
+        "name": "H_L0.1_weight",
+        "clean": 1.0,
+        "attacked": 1.1009337902069092
+      }
+    ],
+    "archived_adv_fingerprint_match": true
+  },
+  "window_rf11": {
+    "surrogate_clean_accuracy": 0.999,
+    "surrogate_eligible_attack_rows": 998,
+    "surrogate_evasion_successes": 300,
+    "surrogate_evasion": 0.30060120240480964,
+    "surrogate_flip_count": 300,
+    "surrogate_flips_equal_archived_300": true,
+    "adv_sha256": "a723d966be78a9f3e89d7ad05c917a361cbf491f14cae377c86c7aaa5e1c4547",
+    "unique_vulnerable_adv_prompt_count": 1,
+    "unique_vulnerable_adv_token_count": 1,
+    "vulnerable_gradient_unique_rows": 1,
+    "first_vulnerable_nonzero_gradient_features": [
+      {
+        "index": 0,
+        "name": "MI_dir_L5_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 1,
+        "name": "MI_dir_L5_mean",
+        "sign": 1.0
+      },
+      {
+        "index": 2,
+        "name": "MI_dir_L5_variance",
+        "sign": -1.0
+      },
+      {
+        "index": 3,
+        "name": "MI_dir_L3_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 4,
+        "name": "MI_dir_L3_mean",
+        "sign": 1.0
+      },
+      {
+        "index": 6,
+        "name": "MI_dir_L1_weight",
+        "sign": 1.0
+      },
+      {
+        "index": 7,
+        "name": "MI_dir_L1_mean",
+        "sign": 1.0
+      },
+      {
+        "index": 8,
+        "name": "MI_dir_L1_variance",
+        "sign": 1.0
+      },
+      {
+        "index": 9,
+        "name": "MI_dir_L0.1_weight",
+        "sign": 1.0
+      }
+    ],
+    "changed_serialized_features": [
+      {
+        "index": 0,
+        "name": "MI_dir_L5_weight",
+        "clean": 1.0,
+        "attacked": 1.0199997425079346
+      },
+      {
+        "index": 1,
+        "name": "MI_dir_L5_mean",
+        "clean": 60.0,
+        "attacked": 60.740142822265625
+      },
+      {
+        "index": 3,
+        "name": "MI_dir_L3_weight",
+        "clean": 1.0,
+        "attacked": 1.0201811790466309
+      },
+      {
+        "index": 4,
+        "name": "MI_dir_L3_mean",
+        "clean": 60.0,
+        "attacked": 60.740291595458984
+      },
+      {
+        "index": 6,
+        "name": "MI_dir_L1_weight",
+        "clean": 1.0,
+        "attacked": 1.0289257764816284
+      },
+      {
+        "index": 7,
+        "name": "MI_dir_L1_mean",
+        "clean": 60.0,
+        "attacked": 60.74114990234375
+      },
+      {
+        "index": 8,
+        "name": "MI_dir_L1_variance",
+        "clean": 0.0,
+        "attacked": 0.36953046917915344
+      },
+      {
+        "index": 9,
+        "name": "MI_dir_L0.1_weight",
+        "clean": 1.0,
+        "attacked": 1.1009337902069092
+      }
+    ]
+  },
+  "scope": "New CPU audit reconstruction of the original RF recipe. Original neural adapters were not available and their predictions were not rerun. Original records are unchanged."
+}

@@ -1,0 +1,15 @@
+# Recorded study environment; Python 3.12.3, CUDA 12.8.
+# Install torch from https://download.pytorch.org/whl/cu128 first.
+torch==2.8.0
+transformers==5.17.0
+peft==0.21.0
+bitsandbytes==0.50.2
+accelerate
+scikit-learn==1.9.1
+numpy==2.1.2
+pandas==3.0.6
+scipy==1.18.1
+pynvml
+jupyter
+nbformat
+tqdm

@@ -1,0 +1,55 @@
+{
+  "window": 7,
+  "ladder": [
+    {
+      "classifier": "majority class",
+      "acc": 0.5,
+      "f1": 0.0,
+      "gap_to_rf": -0.496
+    },
+    {
+      "classifier": "decision stump (depth 1)",
+      "acc": 0.84,
+      "f1": 0.8104265402843602,
+      "gap_to_rf": -0.15600000000000003
+    },
+    {
+      "classifier": "decision tree (depth 2)",
+      "acc": 0.976,
+      "f1": 0.9761904761904762,
+      "gap_to_rf": -0.020000000000000018
+    },
+    {
+      "classifier": "decision tree (depth 3)",
+      "acc": 0.9895,
+      "f1": 0.9894419306184012,
+      "gap_to_rf": -0.00649999999999995
+    },
+    {
+      "classifier": "logistic regression",
+      "acc": 0.8455,
+      "f1": 0.8179139658220389,
+      "gap_to_rf": -0.15049999999999997
+    },
+    {
+      "classifier": "random forest (100)",
+      "acc": 0.996,
+      "f1": 0.996,
+      "gap_to_rf": 0.0
+    }
+  ],
+  "ceiling": 0.996,
+  "stump_feature": "MI_dir_L1_weight",
+  "stump_threshold": 88.71324920654297,
+  "forest_importances": {
+    "MI_dir_L1_weight": 0.3577508580362168,
+    "MI_dir_L3_weight": 0.2200343975955947,
+    "MI_dir_L3_mean": 0.14885913021168887,
+    "MI_dir_L5_weight": 0.13573467194329156,
+    "MI_dir_L5_mean": 0.08846470394732438,
+    "MI_dir_L3_variance": 0.03591251716205194,
+    "MI_dir_L5_variance": 0.013243721103831785
+  },
+  "tree_depth_median": 9,
+  "verdict": "non-trivial"
+}

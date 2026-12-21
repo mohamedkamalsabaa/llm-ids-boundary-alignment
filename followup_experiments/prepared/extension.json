@@ -1,0 +1,26 @@
+{
+  "historical_full": {
+    "clean_accuracy": 0.999,
+    "eligible": 998,
+    "evaded": 300,
+    "asr": 0.30060120240480964,
+    "guard_pass": true,
+    "gradient_density": 0.07379130434782609
+  },
+  "historical_window": {
+    "clean_accuracy": 0.999,
+    "eligible": 998,
+    "evaded": 300,
+    "asr": 0.30060120240480964,
+    "guard_pass": true,
+    "gradient_density": 0.14745
+  },
+  "representation": {
+    "long_unique_pool": 8572,
+    "long_unique_test": 1700,
+    "historical_cluster_long_groups": 1,
+    "long_train_test_overlap_group_split": 0,
+    "long_at_cap_rows": 0
+  },
+  "sha256": "20566e3bd6a0b8c953dc7d3897199b93e324a773b28536a94007ac6e99b5148f"
+}

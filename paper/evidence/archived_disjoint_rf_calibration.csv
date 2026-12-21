@@ -1,0 +1,3 @@
+configuration,clean_accuracy,eligible,evaded,asr,guard_pass,gradient_density
+group_full,0.849,698,0,0.0,False,0.010004347826086956
+group_window,0.849,698,0,0.0,False,0.0015

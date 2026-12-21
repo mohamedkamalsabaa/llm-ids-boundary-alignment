@@ -1,0 +1,5 @@
+model,absolute_delta,absolute_flips,absolute_jaccard,proportional_all_delta,proportional_vis_delta,proportional_hid_delta
+RF,-0.15,300,,-0.15,-0.1485,-0.15
+Qwen2.5-0.5B,-0.15,300,1,-0.15,-0.147,0
+Qwen2.5-1.5B,-0.15,300,1,-0.15,-0.147,0
+LLaMA-3.2-1B,0,0,0,-0.15,-0.15,0

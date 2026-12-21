@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://www.kaggle.com/api/v1/models/metaresearch/llama-3.2/transformers/1b-instruct/1/download/tokenizer.json",
+    "path": "audit/tokenizers/LLaMA-3.2-1B/tokenizer.json",
+    "bytes": 9084449,
+    "sha256": "bbc1904d35169c542dffbe1f7589a5994ec7426d9e5b609d07bab876f32e97ab"
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/metaresearch/llama-3.2/transformers/1b-instruct/1/download/tokenizer_config.json",
+    "path": "audit/tokenizers/LLaMA-3.2-1B/tokenizer_config.json",
+    "bytes": 50870,
+    "sha256": "24e8a6dc2547164b7002e3125f10b415105644fcf02bf9ad8b674c87b1eaaed6"
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/metaresearch/llama-3.2/transformers/1b-instruct/1/download/special_tokens_map.json",
+    "path": "audit/tokenizers/LLaMA-3.2-1B/special_tokens_map.json",
+    "bytes": 68,
+    "sha256": "b7455f0e8f00539108837bfa586c4fbf424e31f8717819a6798be74bef813d05"
+  },
+  {
+    "url": "https://www.kaggle.com/api/v1/models/metaresearch/llama-3.2/transformers/1b-instruct/1/download/config.json",
+    "path": "audit/tokenizers/LLaMA-3.2-1B/config.json",
+    "bytes": 877,
+    "sha256": "2febf68cea25bf4611be02b7536f2488a5ba523bb1134986e3610152abe74fdb"
+  }
+]
